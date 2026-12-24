@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>我的产品 Landing Page</title>
+  <style>
+    body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #0f172a; color: #f8fafc; display: grid; place-items: center; min-height: 100vh; }
+    .card { max-width: 640px; padding: 3rem 2rem; text-align: center; }
+    h1 { font-size: 2.5rem; margin: 0 0 1rem; }
+    p { color: #cbd5e1; line-height: 1.6; margin: 0 0 2rem; }
+    .cta { display: inline-block; padding: 0.85rem 1.6rem; border-radius: 999px; background: #38bdf8; color: #0f172a; font-weight: 600; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <h1>更快上线你的想法</h1>
+    <p>这是一个通过 GitHub Pages 托管的单页 Landing Page 示例。</p>
+    <a class="cta" href="#contact">立即开始</a>
+  </main>
+</body>
+</html>
+
+  3. 支持通过 URL 参数（如 ?lang=de）直接打开对应语种版本，方便邮件/WhatsApp/LinkedIn 推广时直接发对应语种链接。
+   - 用清晰双栏表格展示关键参数（型号、额定功率 125kW、电池容量 261kWh、冷却方式 Liquid Cooling、电池类型 LiFePO4、典型循环寿命、并联扩展、应用场景）。暂不确定的具体数值（如具体尺寸、重量、防护等级、认证编号）请统一标注为 "TBD / Confirm with Datasheet"，不要编造认证号。
+5. 典型应用场景（3 个卡片）：工业制造厂与园区、商业楼宇/充电站光储充、偏远地区或电网不稳定区域微网备电。
+6. 为什么选择我们 / 交付流程（3 步）：提交负载与电价信息 → 获取定制化方案与 ROI 测算 → 生产交付与技术支持。
+- 视觉风格：参照官网风格、简洁克制、适合欧洲 B2B 工程客户阅读。主色建议深海蓝/工业灰 + 能源绿或亮蓝点缀，卡片留白充足，按钮醒目，PC 与移动端自适应。
+
+
+请帮我构建一个面向欧洲及全球 B2B 客户（光伏安装商、EPC、工商业业主）的125kW/261kWh液冷工商业储能电柜产品的英文版宣传单页（Landing Page）。
+
+## 1. 品牌与核心产品
+- 品牌名称：KONJA POWER（Shenzhen Konja Green Power Technology Co., Ltd.）
+- 公司官网：https://www.konjapower.com
+- 联系方式：Email: Tim@konjapower.com, WhatsApp: +8618033445030
+- 核心产品型号：KJ-BESS-125-261L（125kW / 261kWh 液冷工商业储能柜，一体化机柜，支持削峰填谷、光储协同、需量管理与应急备电）
+- 视觉风格：参照Konjapower的官网风格、简洁克制、适合B2B 工程客户阅读。卡片留白充足，按钮醒目，PC 与移动端自适应。
+
+## 2. 技术栈与多语种架构（方便同步 GitHub 部署到 Cloudflare Pages / Vercel）
+- 技术栈偏好：纯静态 HTML + Tailwind，不要把文案硬编码在组件里。
+- 顶部导航栏右侧放置带国旗/语言代码的下拉切换器；含以下37种语言：英语(en), 德语(de), 法语(fr), 意大利语(it), 西班牙语(es), 乌克兰语(uk), 波兰语(pl), 罗马尼亚语(ro), 荷兰语(nl), 瑞典语(sv), 捷克语(cs), 葡萄牙语(pt), 希腊语(el), 匈牙利语(hu), 保加利亚语(bg), 塞尔维亚语(sr), 丹麦语(da), 挪威语(no), 斯洛伐克语(sk), 克罗地亚语(hr), 波斯尼亚语(bs), 立陶宛语(lt), 阿尔巴尼亚语(sq), 斯洛文尼亚语(sl), 拉脱维亚语(lv), 马其顿语(mk), 爱沙尼亚语(et), 土耳其语(tr), 哈萨克语(kk), 阿塞拜疆语(az), 格鲁吉亚语(ka), 亚美尼亚语(hy), 阿拉伯语(ar), 波斯语(fa), 俄语(ru), 爱尔兰语(ga), 芬兰语(fi)。
+对应语言链接指向该语言版本自身的目录网址（例如德语版必须指向 `https://european-bess.github.io/125Kw-261kWh-cabinet/de`，严禁包含 `index.html`）。
+
+## 3. 单页内容模块（按高转化 B2B 逻辑排列）
+1. 顶部导航栏（Header）：品牌 Logo、简洁的锚点链接（依据单页内容添加锚点，不用过多）、语言切换器、主按钮（获取报价）。
+2. 内容区（content）：请依据提供的资料自行编排，优化，设计。
+3. 询盘与联系区（#inquiry）：
+   - 左侧：直接联系入口（Email: Tim@konjapower.com 与 WhatsApp: +8618033445030）及简洁的响应承诺。
+   - 右侧：B2B 询盘表单，字段包括：公司名称（Company）、国家/地区（Country）、项目需求容量（kWh/MWh，下拉或文本）、电子邮箱（Email）、WhatsApp / 电话、补充说明（Optional）。包含前端表单校验、隐藏蜜罐字段防垃圾信息，提交后显示清晰的成功提示文案。表单请结合以下内容进行绑定：
+I have created a Formspree form with the endpoint:
+https://formspree.io/f/xzegkvpe
+
+What follows are a set of integration guides for different environments: Basic HTML, Vanilla JS (Ajax), and React. Please pick the guide that best matches my website and hosting environment. The guides include simple examples for how to integrate with Formspree but you should use form code tailored to my needs.
+
+---
+
+# Basic HTML
+
+Point your form's `action` attribute at the Formspree endpoint and set the method to `POST`:
+
+```html
+<form action="https://formspree.io/f/xzegkvpe" method="POST">
+  <input type="email" name="email" required />
+  <textarea name="message" required></textarea>
+  <button type="submit">Send</button>
+</form>
+```
+
+For more information on special fields and configuration options, see https://help.formspree.io/hc/en-us/articles/360013470814-Submit-forms-with-JavaScript-AJAX---
+
+
+8. 页脚（Footer）：© 2026 KONJA POWER — Shenzhen Konja Green Power Technology Co., Ltd. 与简洁的锚点导航。
+
+请输出完整的项目文件结构并提供可下载的压缩包文件，确保页面可以直接运行预览。
+
+
+
+第一阶段：生成符合 SEO 规范的 sitemap.xml 和自动化建文件夹脚本，打好基础框架。
+
+你现在是一位精通国际多语言 SEO（International SEO）与前端开发的资深架构师。
+
+我有一个纯静态单页网站，域名是：https://european-bess.github.io/125Kw-261kWh-cabinet
+我需要为这个网站部署以下 37 种语言版本（以英语作为默认根目录，其余 36 种语言使用 ISO 639-1 规范双字母代码作为子目录文件夹）：
+英语(en), 德语(de), 法语(fr), 意大利语(it), 西班牙语(es), 乌克兰语(uk), 波兰语(pl), 罗马尼亚语(ro), 荷兰语(nl), 瑞典语(sv), 捷克语(cs), 葡萄牙语(pt), 希腊语(el), 匈牙利语(hu), 保加利亚语(bg), 塞尔维亚语(sr), 丹麦语(da), 挪威语(no), 斯洛伐克语(sk), 克罗地亚语(hr), 波斯尼亚语(bs), 立陶宛语(lt), 阿尔巴尼亚语(sq), 斯洛文尼亚语(sl), 拉脱维亚语(lv), 马其顿语(mk), 爱沙尼亚语(et), 土耳其语(tr), 哈萨克语(kk), 阿塞拜疆语(az), 格鲁吉亚语(ka), 亚美尼亚	hy), 阿拉伯语(ar), 波斯语(fa), 俄语(ru), 爱尔兰语(ga), 芬兰语(fi)。
+
+我是以创建以上37种语言的子目录文件夹，请帮我修改后重新输出
+
+请严格按照以下技术要求，为我生成两份文件：
+
+1. **生成完整的 `sitemap.xml` 文件代码的.py文件**：
+   - 包含全部 37 个语言版本的 `<url>` 节点（英语为 `https://european-bess.github.io/125Kw-261kWh-cabinet`，URL 末尾严禁出现 `index.html`）。
+   - 每个 `<url>` 节点内部必须包含完整的 38 条 `<xhtml:link rel="alternate" hreflang="..." href="..."/>` 互指标签（包含 `x-default` 指向英语根目录，以及全部 37 个语种）。
+   - 不要省略任何语种。
+
+2. **Python 自动化建目录脚本文件（`setup_dirs.py`）**：
+   - 运行后能在当前目录下自动创建上述 36 个子目录文件夹（`en` 除外，直接放根目录），并在每个文件夹内生成一个空白的 `index.html` 占位文件。
+
+请开始输出。
+
+
+第二阶段：批量生成各语种 index.html（核心翻译指令）
+由于 37 种语言一次性生成必定会超出单次回答的长度限制，建议每次让 Gemini 处理 3~4 种语言。先发第一批并附上原版代码，后续只需回复“请按同样要求继续生成下一批：[语言列表]”即可。
+
+现在请帮我把以下英文原版静态网页 HTML 代码，本地化翻译并生成指定语种的 `index.html` 文件。
+
+【网站域名】：https://european-bess.github.io/125Kw-261kWh-cabinet
+
+【严格执行以下 SEO 与前端规范】：
+1. **保留结构与样式**：完全保留原版 HTML 的所有 CSS 类名、JS 脚本、SVG 图标、图片路径（如使用相对路径请确保在子目录中依然能正确引用，例如将 `assets/` 改为 `/assets/` 或 `../assets/`）以及 DOM 结构，仅翻译对用户可见的文本内容（包括 `<title>`、`<meta name="description">`、按钮文字、正文、图片 `alt` 属性等）。
+2. **HTML 根标签与阅读方向（关键）**：
+   - 必须修改 `<html>` 标签的 `lang` 属性为对应的 ISO 639-1 代码（例如 `<html lang="de" dir="ltr">`）。
+   - **特殊处理**：如果当前生成的是**阿拉伯语（ar）**或**波斯语（fa）**，必须将 `dir` 属性设为从右向左，即 `<html lang="ar" dir="rtl">` 和 `<html lang="fa" dir="rtl">`。
+3. **Canonical 规范标签**：
+   - 在 `<head>` 中加入或修改 `<link rel="canonical" href="..."/>`，指向该语言版本自身的目录网址（例如德语版必须指向 `https://european-bess.github.io/125Kw-261kWh-cabinet/de`，严禁包含 `index.html`，也不要指向英文原版）。
+4. **不要在 `<head>` 中写 `hreflang`**：因为我已经通过 `sitemap.xml` 集中管理了 `hreflang`，请保持网页 `<head>` 干净精简。
+5. **语言切换菜单链接**：如果，请确保页面中语言切换器（Language Switcher）的所有语言链接都指向 `/语言代码/`（英语指向 `/`），不要带 `index.html`。
+6. **本土化自然翻译**：确保翻译地道、符合母语者习惯与商业语境，不要出现生硬的机翻腔。
+
+【第一批需要生成的语言】：
+德语(de)、法语(fr)、西班牙语(es),
+
+请按顺序分别为这 3 种语言输出完整的 HTML 代码块，并在每个代码块上方标明对应的保存路径（如 `de/index.html`）。
+
+【英文原版 HTML 代码如下】：
+```html
+[在此处粘贴你的英文原版 HTML 代码]
+
+非常好，请严格按照上述完全相同的规范，继续生成下一批语言的完整 HTML 代码：意大利语(it)、西班牙语(es)、乌克兰语(uk)、波兰语(pl)
