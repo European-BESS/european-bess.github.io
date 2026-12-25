@@ -12,7 +12,23 @@
   const data = i18nRoot[CURRENT_LANG] || i18nRoot.en || {};
   const domain = (window.KONJA_DOMAIN || "https://konjabess.com").replace(/\/+$/, "");
 
-    const resolveAssetSrc = (src) => {
+  const escapeHtml = (str) =>
+    String(str ?? "")
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;")
+      .replace(/'/g, "&#39;");
+
+  const sanitizeUrl = (url, fallback = "#") => {
+    const raw = String(url ?? "").trim();
+    if (!raw) return fallback;
+    if (/^(https?:\/\/|mailto:|tel:|#)/i.test(raw)) return raw;
+    if (raw.startsWith("data:image/")) return raw;
+    return fallback;
+  };
+
+  const resolveAssetSrc = (src) => {
     const raw = String(src ?? "").trim();
     if (!raw) return "/assets/global-network.png";
     if (/^(https?:\/\/|data:|blob:)/i.test(raw)) return raw;
@@ -171,9 +187,9 @@
     }
   }
 
-  // Cases (normalized relative path + eager load + fallback image on error)
+  // Cases (normalized root path + fallback image on error)
   const casesEl = document.getElementById("cases-grid");
-  const fallbackCaseImg = `${assetPrefix}assets/case-containers-01.png`;
+  const fallbackCaseImg = "/assets/case-containers-01.png";
   if (casesEl && data.cases && Array.isArray(data.cases.items)) {
     casesEl.innerHTML = data.cases.items
       .map((c) => {
@@ -224,89 +240,3 @@
     langMenu.style.overflowY = "auto";
     langMenu.style.overscrollBehavior = "contain";
     langMenu.innerHTML = languages
-      .map(
-        (l) =>
-          `<a href="${domain}/${encodeURIComponent(l.code)}" hreflang="${escapeHtml(l.code)}" class="flex items-center justify-between px-3.5 py-2 text-sm rounded-lg ${l.code === CURRENT_LANG ? "bg-blue-50 text-[#0057E7] font-semibold" : "text-slate-700 hover:bg-slate-100"}"><span class="flex items-center gap-2"><span>${escapeHtml(l.flag)}</span><span>${escapeHtml(l.native)}</span></span><span class="text-[11px] uppercase text-slate-400">${escapeHtml(l.code)}</span></a>`
-      )
-      .join("");
-  }
-  if (langToggleBtn && langMenu && !langToggleBtn.dataset.bound) {
-    langToggleBtn.dataset.bound = "1";
-    langToggleBtn.addEventListener("click", (e) => {
-      e.stopPropagation();
-      langMenu.classList.toggle("hidden");
-      if (!langMenu.classList.contains("hidden")) {
-        langMenu.style.maxHeight = "360px";
-        langMenu.style.overflowY = "auto";
-      }
-    });
-    langMenu.addEventListener("click", (e) => e.stopPropagation());
-    if (!document.body.dataset.konjaLangDocBound) {
-      document.body.dataset.konjaLangDocBound = "1";
-      document.addEventListener("click", () => {
-        const menu = document.getElementById("lang-dropdown-menu");
-        if (menu) menu.classList.add("hidden");
-      });
-    }
-  }
-
-  // Mobile nav
-  const mobileBtn = document.getElementById("mobile-menu-btn");
-  const mobileNav = document.getElementById("mobile-nav");
-  if (mobileBtn && mobileNav && !mobileBtn.dataset.bound) {
-    mobileBtn.dataset.bound = "1";
-    mobileBtn.addEventListener("click", () => mobileNav.classList.toggle("hidden"));
-    mobileNav.querySelectorAll("a").forEach((a) =>
-      a.addEventListener("click", () => mobileNav.classList.add("hidden"))
-    );
-  }
-
-  // Formspree AJAX
-  const form = document.getElementById("b2b-inquiry-form");
-  const submitBtn = document.getElementById("form-submit-btn");
-  const feedback = document.getElementById("form-feedback");
-  if (form && !form.dataset.bound) {
-    form.dataset.bound = "1";
-    form.addEventListener("submit", async (e) => {
-      e.preventDefault();
-      if (feedback) feedback.className = "hidden mt-4 p-4 rounded-xl text-sm";
-      const hp = form.querySelector('input[name="_gotcha"]');
-      if (hp && hp.value.trim() !== "") return;
-      if (!form.checkValidity()) {
-        form.reportValidity();
-        return;
-      }
-      const formI18n = (data.inquiry && data.inquiry.form) || {};
-      const originalBtnText = submitBtn ? submitBtn.textContent : "Submit";
-      if (submitBtn) {
-        submitBtn.disabled = true;
-        submitBtn.textContent = formI18n.submitting || "Sending...";
-      }
-      try {
-        const res = await fetch(form.action, {
-          method: "POST",
-          body: new FormData(form),
-          headers: { Accept: "application/json" }
-        });
-        if (!res.ok) throw new Error("Failed");
-        form.reset();
-        if (feedback) {
-          feedback.className = "mt-4 p-4 rounded-xl text-sm bg-emerald-50 border border-emerald-200 text-emerald-800";
-          feedback.innerHTML = `<strong>${escapeHtml(formI18n.successTitle || "Inquiry Received")}</strong><br>${escapeHtml(formI18n.successText || "")}`;
-        }
-      } catch (_err) {
-        if (feedback) {
-          feedback.className = "mt-4 p-4 rounded-xl text-sm bg-red-50 border border-red-200 text-red-800";
-          feedback.innerHTML = `<strong>${escapeHtml(formI18n.errorTitle || "Submission Failed")}</strong><br>${escapeHtml(formI18n.errorText || "")}`;
-        }
-      } finally {
-        if (submitBtn) {
-          submitBtn.disabled = false;
-          submitBtn.textContent = formI18n.submit || originalBtnText;
-        }
-      }
-    });
-  }
-
-  // Footer custom landing page links (centralized via /shared/links.js)
-  const relatedEl = document.getElement
