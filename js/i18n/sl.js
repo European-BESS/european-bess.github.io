@@ -146,10 +146,10 @@ window.I18N_DATA.sl = {
     title: "Uporabniška stran, stran proizvodnje in 12 čezmorskih centrov",
     subtitle: "Oskrbujemo 250+ podjetij v 45+ državah z 12 podružnicami in skupnimi podjetji v 113 državah/regijah.",
     items: [
-      { img: "assets/case-cabinets-01.png", tag: "Uporabniška stran · FV + ESS", title: "C&I omare s fotovoltaiko in shranjevanjem", desc: "Arbitraža med konicami in dolinami, lastna poraba, zmanjšanje stroškov moči in zasilno rezervno napajanje." },
-      { img: "assets/case-substation.png", tag: "Omrežje in industrija", title: "Transformatorska postaja z več omarami", desc: "Modularne zunanje omare za podporo zmogljivosti transformatorjev in odzivanje na povpraševanje." },
-      { img: "assets/case-containers-01.png", tag: "Stran proizvodnje", title: "Zabojniški BESS za veter in sonce", desc: "Glajenje nihanj obnovljivih virov, podpora regulaciji frekvence in omogočanje promptnega trgovanja." },
-      { img: "assets/case-utility-farm.png", tag: "Komunalni obseg", title: "Kontejnerska postaja MW obsega", desc: "Visokozgoščeni 20-čevljevski tekočinsko hlajeni zabojniki z centralnim oblakom za spremljanje EMS." }
+      { img: "/assets/case-cabinets-01.png", tag: "Uporabniška stran · FV + ESS", title: "C&I omare s fotovoltaiko in shranjevanjem", desc: "Arbitraža med konicami in dolinami, lastna poraba, zmanjšanje stroškov moči in zasilno rezervno napajanje." },
+      { img: "/assets/case-substation.png", tag: "Omrežje in industrija", title: "Transformatorska postaja z več omarami", desc: "Modularne zunanje omare za podporo zmogljivosti transformatorjev in odzivanje na povpraševanje." },
+      { img: "/assets/case-containers-01.png", tag: "Stran proizvodnje", title: "Zabojniški BESS za veter in sonce", desc: "Glajenje nihanj obnovljivih virov, podpora regulaciji frekvence in omogočanje promptnega trgovanja." },
+      { img: "/assets/case-utility-farm.png", tag: "Komunalni obseg", title: "Kontejnerska postaja MW obsega", desc: "Visokozgoščeni 20-čevljevski tekočinsko hlajeni zabojniki z centralnim oblakom za spremljanje EMS." }
     ],
     hubs: ["Nemčija — Berlin in Frankfurt", "Nizozemska — Rotterdam", "Češka — Brno", "Španija — Barcelona", "Italija — Milano", "Avstrija", "Bolgarija", "Saudova Arabija — Riad", "Malezija — Kuala Lumpur", "Avstralija — Sydney", "Shenzhen (sedež in R&D)"]
   },

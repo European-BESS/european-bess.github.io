@@ -146,10 +146,10 @@ window.I18N_DATA.bs = {
     title: "Strana potrošača, strana proizvodnje i 12 međunarodnih centara",
     subtitle: "Uslužujemo 250+ preduzeća u 45+ zemalja sa 12 podružnica i zajedničkih preduzeća u 113 zemalja/regija.",
     items: [
-      { img: "assets/case-cabinets-01.png", tag: "Strana potrošača · PV + ESS", title: "K&I fotonaponsko-akumulatorski ormari", desc: "Arbitraža vršnih i nižih tarifa, vlastita potrošnja, smanjenje troškova snage i hitno rezervno napajanje." },
-      { img: "assets/case-substation.png", tag: "Mreža i industrija", title: "Klaster trafostanice s više ormara", desc: "Modularni vanjski nizovi ormara za podršku kapacitetu transformatora i odziv na potražnju." },
-      { img: "assets/case-containers-01.png", tag: "Strana proizvodnje", title: "Kontejnerski BESS za vjetroelektrane i solarne farme", desc: "Ublažava promjenjivost obnovljivih izvora, podržava regulaciju frekvencije i omogućava spot trgovinu." },
-      { img: "assets/case-utility-farm.png", tag: "Komunalna skala", title: "Kontejnerska stanica megavatne snage", desc: "Visokoučinski 20-ft kontejneri s tečnim hlađenjem i centralizovanim oblačnim nadzorom (EMS cloud)." }
+      { img: "/assets/case-cabinets-01.png", tag: "Strana potrošača · PV + ESS", title: "K&I fotonaponsko-akumulatorski ormari", desc: "Arbitraža vršnih i nižih tarifa, vlastita potrošnja, smanjenje troškova snage i hitno rezervno napajanje." },
+      { img: "/assets/case-substation.png", tag: "Mreža i industrija", title: "Klaster trafostanice s više ormara", desc: "Modularni vanjski nizovi ormara za podršku kapacitetu transformatora i odziv na potražnju." },
+      { img: "/assets/case-containers-01.png", tag: "Strana proizvodnje", title: "Kontejnerski BESS za vjetroelektrane i solarne farme", desc: "Ublažava promjenjivost obnovljivih izvora, podržava regulaciju frekvencije i omogućava spot trgovinu." },
+      { img: "/assets/case-utility-farm.png", tag: "Komunalna skala", title: "Kontejnerska stanica megavatne snage", desc: "Visokoučinski 20-ft kontejneri s tečnim hlađenjem i centralizovanim oblačnim nadzorom (EMS cloud)." }
     ],
     hubs: ["Njemačka — Berlin i Frankfurt", "Holandija — Rotterdam", "Češka — Brno", "Španija — Barcelona", "Italija — Milano", "Austrija", "Bugarska", "Saudijska Arabija — Rijad", "Malezija — Kuala Lumpur", "Australija — Sydney", "Shenzhen (Sjedište i R&D)"]
   },

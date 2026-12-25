@@ -146,10 +146,10 @@ window.I18N_DATA.fi = {
     title: "Kuluttajapuoli, tuotantopuoli ja 12 ulkomaista toimipistettä",
     subtitle: "Palvelemme yli 250 yritystä yli 45 maassa 12 sivuliikkeen ja yhteisyrityksen voimin 113 maassa/alueella.",
     items: [
-      { img: "assets/case-cabinets-01.png", tag: "Kuluttajapuoli · PV + ESS", title: "C&I aurinkoenergia- ja varastointikaapit", desc: "Huippuhintojen hyödyntäminen, oma kulutus, kapasiteettimaksujen alentaminen ja hätävarasähkö." },
-      { img: "assets/case-substation.png", tag: "Verkko ja teollisuus", title: "Usean kaapin sähköasemaklusteri", desc: "Modulaariset ulkokaappiryhmät muuntajakapasiteetin tukeen ja kysyntäjoustoon." },
-      { img: "assets/case-containers-01.png", tag: "Tuotantopuoli", title: "Tuuli- ja aurinkoenergian kontti-BESS", desc: "Tasoittaa uusiutuvan energian vaihtelua, tukee taajuudensäätöä ja mahdollistaa spot-kaupankäynnin." },
-      { img: "assets/case-utility-farm.png", tag: "Sähköyhtiöluokka", title: "Megawattiluokan konttisähköasema", desc: "Korkean tiheyden 20 jalan nestejäähdytteiset kontit keskitetyllä EMS-pilvivalvonnalla." }
+      { img: "/assets/case-cabinets-01.png", tag: "Kuluttajapuoli · PV + ESS", title: "C&I aurinkoenergia- ja varastointikaapit", desc: "Huippuhintojen hyödyntäminen, oma kulutus, kapasiteettimaksujen alentaminen ja hätävarasähkö." },
+      { img: "/assets/case-substation.png", tag: "Verkko ja teollisuus", title: "Usean kaapin sähköasemaklusteri", desc: "Modulaariset ulkokaappiryhmät muuntajakapasiteetin tukeen ja kysyntäjoustoon." },
+      { img: "/assets/case-containers-01.png", tag: "Tuotantopuoli", title: "Tuuli- ja aurinkoenergian kontti-BESS", desc: "Tasoittaa uusiutuvan energian vaihtelua, tukee taajuudensäätöä ja mahdollistaa spot-kaupankäynnin." },
+      { img: "/assets/case-utility-farm.png", tag: "Sähköyhtiöluokka", title: "Megawattiluokan konttisähköasema", desc: "Korkean tiheyden 20 jalan nestejäähdytteiset kontit keskitetyllä EMS-pilvivalvonnalla." }
     ],
     hubs: ["Saksa — Berliini ja Frankfurt", "Alankomaat — Rotterdam", "Tšekki — Brno", "Espanja — Barcelona", "Italia — Milano", "Itävalta", "Bulgaria", "Saudi-Arabia — Riyadh", "Malesia — Kuala Lumpur", "Australia — Sydney", "Shenzhen (pääkonttori ja T&K)"]
   },

@@ -146,10 +146,10 @@ window.I18N_DATA.cs = {
     title: "Strana spotřeby, strana výroby a 12 zahraničních poboček",
     subtitle: "Obsluhujeme 250+ podniků ve 45+ zemích s 12 pobočkami a JV ve 113 zemích a regionech.",
     items: [
-      { img: "assets/case-cabinets-01.png", tag: "Strana spotřeby · FVE + ESS", title: "Komerční a průmyslové FVE-bateriové skříně", desc: "Arbitráž špiček a údolí, vlastní spotřeba, snížení poplatků za rezervovaný výkon a nouzové zálohování." },
-      { img: "assets/case-substation.png", tag: "Síť a průmysl", title: "Cluster víceskříňových rozvoden", desc: "Modulární venkovní sestavy skříní pro podporu kapacity transformátorů a řízení spotřeby." },
-      { img: "assets/case-containers-01.png", tag: "Strana výroby", title: "Kontejnerové BESS pro větrné a solární farmy", desc: "Vyhlazování fluktuací obnovitelných zdrojů, podpora regulace frekvence a umožnění obchodování na spotovém trhu." },
-      { img: "assets/case-utility-farm.png", tag: "Energetika (Utility Scale)", title: "MW kontejnerová stanice", desc: "20ft kontejnery s vysokou hustotou a kapalinovým chlazením a centralizovaným cloudovým monitoringem EMS." }
+      { img: "/assets/case-cabinets-01.png", tag: "Strana spotřeby · FVE + ESS", title: "Komerční a průmyslové FVE-bateriové skříně", desc: "Arbitráž špiček a údolí, vlastní spotřeba, snížení poplatků za rezervovaný výkon a nouzové zálohování." },
+      { img: "/assets/case-substation.png", tag: "Síť a průmysl", title: "Cluster víceskříňových rozvoden", desc: "Modulární venkovní sestavy skříní pro podporu kapacity transformátorů a řízení spotřeby." },
+      { img: "/assets/case-containers-01.png", tag: "Strana výroby", title: "Kontejnerové BESS pro větrné a solární farmy", desc: "Vyhlazování fluktuací obnovitelných zdrojů, podpora regulace frekvence a umožnění obchodování na spotovém trhu." },
+      { img: "/assets/case-utility-farm.png", tag: "Energetika (Utility Scale)", title: "MW kontejnerová stanice", desc: "20ft kontejnery s vysokou hustotou a kapalinovým chlazením a centralizovaným cloudovým monitoringem EMS." }
     ],
     hubs: ["Německo — Berlín a Frankfurt", "Nizozemsko — Rotterdam", "Česká republika — Brno", "Španělsko — Barcelona", "Itálie — Milán", "Rakousko", "Bulharsko", "Saúdská Arábie — Rijád", "Malajsie — Kuala Lumpur", "Austrálie — Sydney", "Shenzhen (centrála a VaV)"]
   },

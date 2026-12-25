@@ -146,10 +146,10 @@ window.I18N_DATA.ro = {
     title: "Partea Consumatorului, Partea Generării și 12 Hub-uri Globale",
     subtitle: "Deservim peste 250 de întreprinderi din 45+ țări cu 12 filiale și JV-uri în 113 țări/regiuni.",
     items: [
-      { img: "assets/case-cabinets-01.png", tag: "Partea Consumatorului · PV + ESS", title: "Dulapuri C&I PV-Stocare", desc: "Arbitraj vârf-gol, autoconsum, reducerea taxei de capacitate și backup de urgență." },
-      { img: "assets/case-substation.png", tag: "Rețea și Industrial", title: "Grup de Substații cu Mai multe Dulapuri", desc: "Matrici modulare de dulapuri de exterior pentru suportul capacității transformatoarelor și răspuns la cerere." },
-      { img: "assets/case-containers-01.png", tag: "Partea Generării", title: "BESS Containerizat pentru Eoliene și Solare", desc: "Netezește variabilitatea regenerabilă, sprijină reglarea frecvenței și permite tranzacționarea pe piața spot." },
-      { img: "assets/case-utility-farm.png", tag: "Scară Utilitară", title: "Stație Containerizată de Scară MW", desc: "Containere de 20ft răcite cu lichid de mare densitate, cu monitorizare cloud EMS centralizată." }
+      { img: "/assets/case-cabinets-01.png", tag: "Partea Consumatorului · PV + ESS", title: "Dulapuri C&I PV-Stocare", desc: "Arbitraj vârf-gol, autoconsum, reducerea taxei de capacitate și backup de urgență." },
+      { img: "/assets/case-substation.png", tag: "Rețea și Industrial", title: "Grup de Substații cu Mai multe Dulapuri", desc: "Matrici modulare de dulapuri de exterior pentru suportul capacității transformatoarelor și răspuns la cerere." },
+      { img: "/assets/case-containers-01.png", tag: "Partea Generării", title: "BESS Containerizat pentru Eoliene și Solare", desc: "Netezește variabilitatea regenerabilă, sprijină reglarea frecvenței și permite tranzacționarea pe piața spot." },
+      { img: "/assets/case-utility-farm.png", tag: "Scară Utilitară", title: "Stație Containerizată de Scară MW", desc: "Containere de 20ft răcite cu lichid de mare densitate, cu monitorizare cloud EMS centralizată." }
     ],
     hubs: ["Germania — Berlin & Frankfurt", "Țările de Jos — Rotterdam", "Cehia — Brno", "Spania — Barcelona", "Italia — Milano", "Austria", "Bulgaria", "Arabia Saudită — Riad", "Malaezia — Kuala Lumpur", "Australia — Sydney", "Shenzhen (Sediu Central & R&D)"]
   },

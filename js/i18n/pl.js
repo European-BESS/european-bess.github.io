@@ -146,10 +146,10 @@ window.I18N_DATA.pl = {
     title: "Strona użytkownika, strona wytwarzania i 12 oddziałów zagranicznych",
     subtitle: "Obsługa ponad 250 przedsiębiorstw w ponad 45 krajach, z 12 oddziałami i spółkami joint venture w 113 krajach/regionach.",
     items: [
-      { img: "assets/case-cabinets-01.png", tag: "Strona użytkownika · PV + ESS", title: "Komercyjne i przemysłowe szafy PV-Magazyn", desc: "Arbitraż szczytowo-dolinny, autokonsumpcja, redukcja opłat za moc szczytową oraz awaryjne zasilanie rezerwowe." },
-      { img: "assets/case-substation.png", tag: "Sieć i przemysł", title: "Klastry podstacji wieloszafowych", desc: "Modułowe zewnętrzne układy szafowe do wsparcia wydajności transformatorów i zarządzania popytem." },
-      { img: "assets/case-containers-01.png", tag: "Strona wytwarzania", title: "Kontenerowe magazyny energii dla farm wiatrowych i słonecznych", desc: "Wygładzanie zmienności źródeł odnawialnych, wsparcie regulacji częstotliwości i obsługa handlu spotowego." },
-      { img: "assets/case-utility-farm.png", tag: "Skala użyteczności publicznej", title: "Kontenerowa stacja magazynowania w skali MW", desc: "Wysokogęstościowe 20-stopowe kontenery chłodzone cieczą z scentralizowanym monitorowaniem w chmurze EMS." }
+      { img: "/assets/case-cabinets-01.png", tag: "Strona użytkownika · PV + ESS", title: "Komercyjne i przemysłowe szafy PV-Magazyn", desc: "Arbitraż szczytowo-dolinny, autokonsumpcja, redukcja opłat za moc szczytową oraz awaryjne zasilanie rezerwowe." },
+      { img: "/assets/case-substation.png", tag: "Sieć i przemysł", title: "Klastry podstacji wieloszafowych", desc: "Modułowe zewnętrzne układy szafowe do wsparcia wydajności transformatorów i zarządzania popytem." },
+      { img: "/assets/case-containers-01.png", tag: "Strona wytwarzania", title: "Kontenerowe magazyny energii dla farm wiatrowych i słonecznych", desc: "Wygładzanie zmienności źródeł odnawialnych, wsparcie regulacji częstotliwości i obsługa handlu spotowego." },
+      { img: "/assets/case-utility-farm.png", tag: "Skala użyteczności publicznej", title: "Kontenerowa stacja magazynowania w skali MW", desc: "Wysokogęstościowe 20-stopowe kontenery chłodzone cieczą z scentralizowanym monitorowaniem w chmurze EMS." }
     ],
     hubs: ["Niemcy — Berlin i Frankfurt", "Holandia — Rotterdam", "Czechy — Brno", "Hiszpania — Barcelona", "Włochy — Mediolan", "Austria", "Bułgaria", "Arabia Saudyjska — Rijad", "Malezja — Kuala Lumpur", "Australia — Sydney", "Shenzhen (Siedziba główna i B+R)"]
   },

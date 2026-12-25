@@ -146,10 +146,10 @@ window.I18N_DATA.sr = {
     title: "Strana korisnika, strana proizvodnje i 12 prekomorskih centara",
     subtitle: "Uslužujemo 250+ preduzeća u 45+ zemalja sa 12 filijala i zajedničkih preduzeća u 113 zemalja/regiona.",
     items: [
-      { img: "assets/case-cabinets-01.png", tag: "Strana korisnika · Solarna elektrana + ESS", title: "C&I solarno-skladišni ormani", desc: "Arbitraža vršnih i nižih tarifa, sopstvena potrošnja, smanjenje naknade za vršno opterećenje i hitno rezervno napajanje." },
-      { img: "assets/case-substation.png", tag: "Mreža i industrija", title: "Kaster transformatorske stanice sa više ormana", desc: "Modularni spoljni nizovi ormana za podršku kapacitetu transformatora i odziv na potražnju." },
-      { img: "assets/case-containers-01.png", tag: "Strana proizvodnje", title: "Kontejnerski BESS za vetroparkove i solarne parkove", desc: "Ublažava varijabilnost obnovljivih izvora, podržava regulaciju frekvencije i omogućava trgovinu na spot tržištu." },
-      { img: "assets/case-utility-farm.png", tag: "Komunalni nivo", title: "Kontejnerska stanica megavatne skale", desc: "20-stopni kontejneri visoke gustine sa tečnim hlađenjem i centralizovanim EMS klaud nadzorom." }
+      { img: "/assets/case-cabinets-01.png", tag: "Strana korisnika · Solarna elektrana + ESS", title: "C&I solarno-skladišni ormani", desc: "Arbitraža vršnih i nižih tarifa, sopstvena potrošnja, smanjenje naknade za vršno opterećenje i hitno rezervno napajanje." },
+      { img: "/assets/case-substation.png", tag: "Mreža i industrija", title: "Kaster transformatorske stanice sa više ormana", desc: "Modularni spoljni nizovi ormana za podršku kapacitetu transformatora i odziv na potražnju." },
+      { img: "/assets/case-containers-01.png", tag: "Strana proizvodnje", title: "Kontejnerski BESS za vetroparkove i solarne parkove", desc: "Ublažava varijabilnost obnovljivih izvora, podržava regulaciju frekvencije i omogućava trgovinu na spot tržištu." },
+      { img: "/assets/case-utility-farm.png", tag: "Komunalni nivo", title: "Kontejnerska stanica megavatne skale", desc: "20-stopni kontejneri visoke gustine sa tečnim hlađenjem i centralizovanim EMS klaud nadzorom." }
     ],
     hubs: ["Nemačka — Berlin i Frankfurt", "Holandija — Roterdam", "Češka — Brno", "Španija — Barselona", "Italija — Milano", "Austrija", "Bugarska", "Saudijska Arabija — Rijad", "Malezija — Kuala Lumpur", "Australija — Sidnej", "Šenžen (Sedište i Istraživanje i razvoj)"]
   },

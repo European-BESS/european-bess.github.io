@@ -146,10 +146,10 @@ window.I18N_DATA.sq = {
     title: "Ana e Përdoruesit, Ana e Prodhimit & 12 Qendra Jashtë Vendit",
     subtitle: "Duke u shërbyer mbi 250 ndërmarrjeve në 45+ vende me 12 degë & JV në 113 vende/rajone.",
     items: [
-      { img: "assets/case-cabinets-01.png", tag: "Ana e Përdoruesit · PV + ESS", title: "Kabinete Ruajtjeje C&I PV", desc: "Arbitrazhi i pikut-luginës, vetë-konsumi, ulja e tarifës së kapacitetit dhe rezervë emergjence." },
-      { img: "assets/case-substation.png", tag: "Rrjeti & Industriale", title: "Grupi i Nënstacionit me Shumë Kabinete", desc: "Matrica kabinetesh modulare të jashtme për mbështetjen e kapacitetit të transformatorit dhe reagimin ndaj kërkesës." },
-      { img: "assets/case-containers-01.png", tag: "Ana e Prodhimit", title: "BESS Kontejnerik me Erë & Diell", desc: "Zbut ndryshueshmërinë e burimeve të rinovueshme, mbështet rregullimin e frekuencës dhe mundëson tregtimin spot." },
-      { img: "assets/case-utility-farm.png", tag: "Shkalla Komunale", title: "Stacion Kontejnerik në Shkallë MW", desc: "Kontejnerë me ftohje me lëng 20ft me densitet të lartë me monitorim të centralizuar në renë e EMS." }
+      { img: "/assets/case-cabinets-01.png", tag: "Ana e Përdoruesit · PV + ESS", title: "Kabinete Ruajtjeje C&I PV", desc: "Arbitrazhi i pikut-luginës, vetë-konsumi, ulja e tarifës së kapacitetit dhe rezervë emergjence." },
+      { img: "/assets/case-substation.png", tag: "Rrjeti & Industriale", title: "Grupi i Nënstacionit me Shumë Kabinete", desc: "Matrica kabinetesh modulare të jashtme për mbështetjen e kapacitetit të transformatorit dhe reagimin ndaj kërkesës." },
+      { img: "/assets/case-containers-01.png", tag: "Ana e Prodhimit", title: "BESS Kontejnerik me Erë & Diell", desc: "Zbut ndryshueshmërinë e burimeve të rinovueshme, mbështet rregullimin e frekuencës dhe mundëson tregtimin spot." },
+      { img: "/assets/case-utility-farm.png", tag: "Shkalla Komunale", title: "Stacion Kontejnerik në Shkallë MW", desc: "Kontejnerë me ftohje me lëng 20ft me densitet të lartë me monitorim të centralizuar në renë e EMS." }
     ],
     hubs: ["Gjermani — Berlin & Frankfurt", "Holandë — Roterdam", "Çeki — Brno", "Spanjë — Barcelonë", "Itali — Milano", "Austri", "Bullgari", "Arabia Saudite — Riad", "Malajzi — Kualalumpur", "Australi — Sidnei", "Shenzhen (Selia & Kërkim-Zhvillimi)"]
   },

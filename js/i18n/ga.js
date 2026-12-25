@@ -146,10 +146,10 @@ window.I18N_DATA.ga = {
     title: "Taobh an Úsáideora, Taobh an Ghinearáta & 12 Ionad Thar Lear",
     subtitle: "Ag freastal ar 250+ fiontar thar 45+ tír le 12 bhrainse & comhfhiontar i 113 tír/réigiún.",
     items: [
-      { img: "assets/case-cabinets-01.png", tag: "Taobh an Úsáideora · PV + ESS", title: "Caibinéid Stórála PV C&I", desc: "Arbitráiste buaic-ghleannta, féin-ídiú, laghdú táille acmhainne, agus cúltaca éigeandála." },
-      { img: "assets/case-substation.png", tag: "Greille & Tionsclaíoch", title: "Braisle Fo-stáisiúin Il-Chaibinéid", desc: "Raonta caibinéid lasmuigh modúlacha do thacaíocht acmhainne claochladáin agus freagairt éilimh." },
-      { img: "assets/case-containers-01.png", tag: "Taobh an Ghinearáta", title: "BESS Coimeádáin Gaoithe & Gréine", desc: "Mhaolaíonn luaineacht in-athnuaite, tacaíonn le rialáil minicíochta, agus cumasaíonn trádáil spota." },
-      { img: "assets/case-utility-farm.png", tag: "Scála Fóntais", title: "Stáisiún Coimeádáin ar Scála MW", desc: "Coimeádáin fuaraithe le leacht 20 troigh ar dhlús ard le monatóireacht chlóis EMS láraithe." }
+      { img: "/assets/case-cabinets-01.png", tag: "Taobh an Úsáideora · PV + ESS", title: "Caibinéid Stórála PV C&I", desc: "Arbitráiste buaic-ghleannta, féin-ídiú, laghdú táille acmhainne, agus cúltaca éigeandála." },
+      { img: "/assets/case-substation.png", tag: "Greille & Tionsclaíoch", title: "Braisle Fo-stáisiúin Il-Chaibinéid", desc: "Raonta caibinéid lasmuigh modúlacha do thacaíocht acmhainne claochladáin agus freagairt éilimh." },
+      { img: "/assets/case-containers-01.png", tag: "Taobh an Ghinearáta", title: "BESS Coimeádáin Gaoithe & Gréine", desc: "Mhaolaíonn luaineacht in-athnuaite, tacaíonn le rialáil minicíochta, agus cumasaíonn trádáil spota." },
+      { img: "/assets/case-utility-farm.png", tag: "Scála Fóntais", title: "Stáisiún Coimeádáin ar Scála MW", desc: "Coimeádáin fuaraithe le leacht 20 troigh ar dhlús ard le monatóireacht chlóis EMS láraithe." }
     ],
     hubs: ["An Ghearmáin — Beirlín & Frankfurt", "An Ísiltír — Rotterdam", "Poblacht na Seice — Brno", "An Spáinn — Barcelona", "An Iodáil — Milano", "An Ostair", "An Bhulgáir", "An Araib Shádach — Riyadh", "An Mhalaeisia — Kuala Lumpur", "An Astráil — Sydney", "Shenzhen (Ceanncheathrú & T&F)"]
   },

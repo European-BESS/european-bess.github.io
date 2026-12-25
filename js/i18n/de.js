@@ -146,10 +146,10 @@ window.I18N_DATA.de = {
     title: "Verbraucherseite, Erzeugungsseite & 12 Auslands-Hubs",
     subtitle: "Wir betreuen über 250 Unternehmen in mehr als 45 Ländern mit 12 Niederlassungen & JVs in 113 Ländern/Regionen.",
     items: [
-      { img: "assets/case-cabinets-01.png", tag: "Verbraucherseite · PV + ESS", title: "C&I PV-Speicherschränke", desc: "Lastspitzenkappung (Peak Shaving), Eigenverbrauch, Reduzierung von Leistungspreisen und Notstromversorgung." },
-      { img: "assets/case-substation.png", tag: "Netz & Industrie", title: "Multischrank-Substations-Cluster", desc: "Modulare Outdoor-Schranksysteme zur Transformator-Kapazitätsunterstützung und Laststeuerung." },
-      { img: "assets/case-containers-01.png", tag: "Erzeugungsseite", title: "Wind- & Solar-Container-BESS", desc: "Glättung fluktuierender Erneuerbarer, Frequenzregelung und Teilnahme am Spotmarkt." },
-      { img: "assets/case-utility-farm.png", tag: "Großkraftwerksmaßstab", title: "MW-Container-Speicherstation", desc: "Hochdichte 20-Fuß-Flüssigkeitskühlungscontainer mit zentraler EMS-Cloud-Überwachung." }
+      { img: "/assets/case-cabinets-01.png", tag: "Verbraucherseite · PV + ESS", title: "C&I PV-Speicherschränke", desc: "Lastspitzenkappung (Peak Shaving), Eigenverbrauch, Reduzierung von Leistungspreisen und Notstromversorgung." },
+      { img: "/assets/case-substation.png", tag: "Netz & Industrie", title: "Multischrank-Substations-Cluster", desc: "Modulare Outdoor-Schranksysteme zur Transformator-Kapazitätsunterstützung und Laststeuerung." },
+      { img: "/assets/case-containers-01.png", tag: "Erzeugungsseite", title: "Wind- & Solar-Container-BESS", desc: "Glättung fluktuierender Erneuerbarer, Frequenzregelung und Teilnahme am Spotmarkt." },
+      { img: "/assets/case-utility-farm.png", tag: "Großkraftwerksmaßstab", title: "MW-Container-Speicherstation", desc: "Hochdichte 20-Fuß-Flüssigkeitskühlungscontainer mit zentraler EMS-Cloud-Überwachung." }
     ],
     hubs: ["Deutschland — Berlin & Frankfurt", "Niederlande — Rotterdam", "Tschechien — Brünn", "Spanien — Barcelona", "Italien — Mailand", "Österreich", "Bulgarien", "Saudi-Arabien — Riad", "Malaysia — Kuala Lumpur", "Australien — Sydney", "Shenzhen (Zentrale & F&E)"]
   },

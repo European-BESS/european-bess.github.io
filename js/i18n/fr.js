@@ -146,10 +146,10 @@ window.I18N_DATA.fr = {
     title: "Côté utilisateur, côté production et 12 plaques tournantes à l'étranger",
     subtitle: "Au service de plus de 250 entreprises dans plus de 45 pays avec 12 succursales et coentreprises dans 113 pays/régions.",
     items: [
-      { img: "assets/case-cabinets-01.png", tag: "Côté utilisateur · PV + ESS", title: "Armoires PV-Stockage C&I", desc: "Arbitrage heures pleines/creuses, autoconsommation, réduction des frais de capacité et secours d'urgence." },
-      { img: "assets/case-substation.png", tag: "Réseau et industriel", title: "Cluster de sous-stations multi-armoires", desc: "Réseaux d'armoires extérieures modulaires pour le support de capacité de transformateur et la réponse à la demande." },
-      { img: "assets/case-containers-01.png", tag: "Côté production", title: "BESS conteneurisé éolien et solaire", desc: "Lisse la variabilité des énergies renouvelables, soutient la régulation de fréquence et permet le négoce au comptant." },
-      { img: "assets/case-utility-farm.png", tag: "Grande échelle (Utility)", title: "Station conteneurisée à l'échelle MW", desc: "Conteneurs refroidis par liquide de 20 pieds à haute densité avec surveillance cloud EMS centralisée." }
+      { img: "/assets/case-cabinets-01.png", tag: "Côté utilisateur · PV + ESS", title: "Armoires PV-Stockage C&I", desc: "Arbitrage heures pleines/creuses, autoconsommation, réduction des frais de capacité et secours d'urgence." },
+      { img: "/assets/case-substation.png", tag: "Réseau et industriel", title: "Cluster de sous-stations multi-armoires", desc: "Réseaux d'armoires extérieures modulaires pour le support de capacité de transformateur et la réponse à la demande." },
+      { img: "/assets/case-containers-01.png", tag: "Côté production", title: "BESS conteneurisé éolien et solaire", desc: "Lisse la variabilité des énergies renouvelables, soutient la régulation de fréquence et permet le négoce au comptant." },
+      { img: "/assets/case-utility-farm.png", tag: "Grande échelle (Utility)", title: "Station conteneurisée à l'échelle MW", desc: "Conteneurs refroidis par liquide de 20 pieds à haute densité avec surveillance cloud EMS centralisée." }
     ],
     hubs: ["Allemagne — Berlin & Francfort", "Pays-Bas — Rotterdam", "Tchéquie — Brno", "Espagne — Barcelone", "Italie — Milan", "Autriche", "Bulgarie", "Arabie saoudite — Riyad", "Malaisie — Kuala Lumpur", "Australie — Sydney", "Shenzhen (Siège social & R&D)"]
   },

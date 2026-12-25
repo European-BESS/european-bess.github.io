@@ -146,10 +146,10 @@ window.I18N_DATA.pt = {
     title: "Lado do Consumidor, Lado da Geração e 12 Hubs Ultramarinos",
     subtitle: "A servir mais de 250 empresas em mais de 45 países, com 12 filiais e JVs em 113 países/regiões.",
     items: [
-      { img: "assets/case-cabinets-01.png", tag: "Lado do Consumidor · FV + ESS", title: "Armários FV-Armazenamento C&I", desc: "Arbitragem vazio-cheio, autoconsumo, redução de taxas de potência e backup de emergência." },
-      { img: "assets/case-substation.png", tag: "Rede e Industrial", title: "Cluster de Subestação Multi-Armário", desc: "Matrizes de armários modulares para exterior para suporte à capacidade de transformadores e resposta à procura." },
-      { img: "assets/case-containers-01.png", tag: "Lado da Geração", title: "BESS em Contentor Eólico e Solar", desc: "Suaviza a intermitência renovável, apoia a regulação de frequência e permite a negociação no mercado spot." },
-      { img: "assets/case-utility-farm.png", tag: "Escala Utility", title: "Estação em Contentor de Escala MW", desc: "Contentores arrefecidos a líquido de 20 pés de alta densidade com monitorização em nuvem EMS centralizada." }
+      { img: "/assets/case-cabinets-01.png", tag: "Lado do Consumidor · FV + ESS", title: "Armários FV-Armazenamento C&I", desc: "Arbitragem vazio-cheio, autoconsumo, redução de taxas de potência e backup de emergência." },
+      { img: "/assets/case-substation.png", tag: "Rede e Industrial", title: "Cluster de Subestação Multi-Armário", desc: "Matrizes de armários modulares para exterior para suporte à capacidade de transformadores e resposta à procura." },
+      { img: "/assets/case-containers-01.png", tag: "Lado da Geração", title: "BESS em Contentor Eólico e Solar", desc: "Suaviza a intermitência renovável, apoia a regulação de frequência e permite a negociação no mercado spot." },
+      { img: "/assets/case-utility-farm.png", tag: "Escala Utility", title: "Estação em Contentor de Escala MW", desc: "Contentores arrefecidos a líquido de 20 pés de alta densidade com monitorização em nuvem EMS centralizada." }
     ],
     hubs: ["Alemanha — Berlim e Frankfurt", "Países Baixos — Roterdão", "Chéquia — Brno", "Espanha — Barcelona", "Itália — Milão", "Áustria", "Bulgária", "Arábia Saudita — Riade", "Malásia — Kuala Lumpur", "Austrália — Sydney", "Shenzhen (Sede e I&D)"]
   },

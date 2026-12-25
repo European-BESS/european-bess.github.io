@@ -146,10 +146,10 @@ window.I18N_DATA.az = {
     title: "İstehlakçı Tərəfi, İstehsal Tərəfi və 12 Xarici Mərkəz",
     subtitle: "113 ölkə/bölgədə 12 filial və birgə müəssisə ilə 45+ ölkədə 250+ müəssisəyə xidmət göstərilir.",
     items: [
-      { img: "assets/case-cabinets-01.png", tag: "İstehlakçı Tərəfi · PV + ESS", title: "KT PV-Saxlama Şkafları", desc: "Pik-düşük qiymət arbitrajı, özü-özünü təminetmə, güc haqqının azaldılması və fövqəladə ehtiyat nüsxə." },
-      { img: "assets/case-substation.png", tag: "Şəbəkə və Sənaye", title: "Çoxlu Şkaflı Yarımstansiya Klasteri", desc: "Transformator gücünün dəstəklənməsi və tələbatın tənzimlənməsi üçün modul açıq hava şkaf massivləri." },
-      { img: "assets/case-containers-01.png", tag: "İstehsal Tərəfi", title: "Külək və Günəş Konteyneri BESS", desc: "Bərpa olunan enerjinin dəyişkənliyini hamarlayır, tezlik tənzimlənməsini dəstəkləyir və spot ticarəti təmin edir." },
-      { img: "assets/case-utility-farm.png", tag: "Kommunal Miqyaslı", title: "MVt Miqyaslı Konteyner Stansiyası", desc: "Mərkəzləşdirilmiş EMS bulud monitorinqi ilə yüksək sıxlıqlı 20 futluq maye soyutmalı konteynerlər." }
+      { img: "/assets/case-cabinets-01.png", tag: "İstehlakçı Tərəfi · PV + ESS", title: "KT PV-Saxlama Şkafları", desc: "Pik-düşük qiymət arbitrajı, özü-özünü təminetmə, güc haqqının azaldılması və fövqəladə ehtiyat nüsxə." },
+      { img: "/assets/case-substation.png", tag: "Şəbəkə və Sənaye", title: "Çoxlu Şkaflı Yarımstansiya Klasteri", desc: "Transformator gücünün dəstəklənməsi və tələbatın tənzimlənməsi üçün modul açıq hava şkaf massivləri." },
+      { img: "/assets/case-containers-01.png", tag: "İstehsal Tərəfi", title: "Külək və Günəş Konteyneri BESS", desc: "Bərpa olunan enerjinin dəyişkənliyini hamarlayır, tezlik tənzimlənməsini dəstəkləyir və spot ticarəti təmin edir." },
+      { img: "/assets/case-utility-farm.png", tag: "Kommunal Miqyaslı", title: "MVt Miqyaslı Konteyner Stansiyası", desc: "Mərkəzləşdirilmiş EMS bulud monitorinqi ilə yüksək sıxlıqlı 20 futluq maye soyutmalı konteynerlər." }
     ],
     hubs: ["Almaniya — Berlin və Frankfurt", "Niderland — Rotterdam", "Çexiya — Brno", "İspaniya — Barselona", "İtaliya — Milan", "Avstriya", "Bolqarıstan", "Səudiyyə Ərəbistanı — Ər-Riyad", "Malayziya — Kuala-Lumpur", "Avstraliya — Sidney", "Shenzhen (Baş Ofis və Ar-Ge)"]
   },

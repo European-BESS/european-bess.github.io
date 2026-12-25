@@ -146,10 +146,10 @@ window.I18N_DATA.it = {
     title: "Lato Utente, Lato Generazione & 12 Hub Oltreoceano",
     subtitle: "Al servizio di oltre 250 aziende in oltre 45 paesi con 12 filiali e JV in 113 paesi/regioni.",
     items: [
-      { img: "assets/case-cabinets-01.png", tag: "Lato Utente · FV + ESS", title: "Armadi Fotovoltaico-Accumulo C&I", desc: "Arbitraggio picco-valle, autoconsumo, riduzione dei costi di potenza e backup di emergenza." },
-      { img: "assets/case-substation.png", tag: "Reti & Industriale", title: "Cluster di Sottostazioni Multi-Armadio", desc: "Schiere di armadi da esterno modulari per il supporto della capacità del trasformatore e risposta alla domanda." },
-      { img: "assets/case-containers-01.png", tag: "Lato Generazione", title: "BESS Containerizzato per Eolico e Solare", desc: "Mitiga la variabilità delle rinnovabili, supporta la regolazione di frequenza e abilita il trading spot." },
-      { img: "assets/case-utility-farm.png", tag: "Utility Scale", title: "Stazione Containerizzata su Scala Industriale", desc: "Container a raffreddamento a liquido ad alta densità da 20 piedi con monitoraggio cloud EMS centralizzato." }
+      { img: "/assets/case-cabinets-01.png", tag: "Lato Utente · FV + ESS", title: "Armadi Fotovoltaico-Accumulo C&I", desc: "Arbitraggio picco-valle, autoconsumo, riduzione dei costi di potenza e backup di emergenza." },
+      { img: "/assets/case-substation.png", tag: "Reti & Industriale", title: "Cluster di Sottostazioni Multi-Armadio", desc: "Schiere di armadi da esterno modulari per il supporto della capacità del trasformatore e risposta alla domanda." },
+      { img: "/assets/case-containers-01.png", tag: "Lato Generazione", title: "BESS Containerizzato per Eolico e Solare", desc: "Mitiga la variabilità delle rinnovabili, supporta la regolazione di frequenza e abilita il trading spot." },
+      { img: "/assets/case-utility-farm.png", tag: "Utility Scale", title: "Stazione Containerizzata su Scala Industriale", desc: "Container a raffreddamento a liquido ad alta densità da 20 piedi con monitoraggio cloud EMS centralizzato." }
     ],
     hubs: ["Germania — Berlino & Francoforte", "Paesi Bassi — Rotterdam", "Repubblica Ceca — Brno", "Spagna — Barcellona", "Italia — Milano", "Austria", "Bulgaria", "Arabia Saudita — Riad", "Malaysia — Kuala Lumpur", "Australia — Sydney", "Shenzhen (HQ e R&D)"]
   },

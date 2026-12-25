@@ -146,10 +146,10 @@ window.I18N_DATA.et = {
     title: "Tarbijapool, tootmispool ja 12 ülemere esindust",
     subtitle: "Teenindame 250+ ettevõtet rohkem kui 45 riigis, omades 12 filiaali ja ühisettevõtet ning tegutsedes 113 riigis/piirkonnas.",
     items: [
-      { img: "assets/case-cabinets-01.png", tag: "Tarbijapool · PV + ESS", title: "C&I päikeseenergia-salvestuskapid", desc: "Tipu- ja oruhinnavahede arbitraaž, omatarbimine, võimsustasu vähendamine ja avariivarutoide." },
-      { img: "assets/case-substation.png", tag: "Võrgu- ja tööstusrakendused", title: "Mitmekapiline alajaama klaster", desc: "Modulaarsed välikappide süsteemid transformaatori võimsuse toetamiseks ja nõudluse ohjamiseks." },
-      { img: "assets/case-containers-01.png", tag: "Tootmispool", title: "Tuule- ja päikeseenergia konteiner-BESS", desc: "Ühtlustab taastuvenergia kõikumisi, toetab sageduse reguleerimist ja võimaldab börsikaubandust." },
-      { img: "assets/case-utility-farm.png", tag: "Kommunaaltase", title: "Megavatilaadne konteiner-alajaam", desc: "Suure tihedusega 20-jalased vedelikjahutusega konteinerid tsentraliseeritud EMS pilvemonitooringuga." }
+      { img: "/assets/case-cabinets-01.png", tag: "Tarbijapool · PV + ESS", title: "C&I päikeseenergia-salvestuskapid", desc: "Tipu- ja oruhinnavahede arbitraaž, omatarbimine, võimsustasu vähendamine ja avariivarutoide." },
+      { img: "/assets/case-substation.png", tag: "Võrgu- ja tööstusrakendused", title: "Mitmekapiline alajaama klaster", desc: "Modulaarsed välikappide süsteemid transformaatori võimsuse toetamiseks ja nõudluse ohjamiseks." },
+      { img: "/assets/case-containers-01.png", tag: "Tootmispool", title: "Tuule- ja päikeseenergia konteiner-BESS", desc: "Ühtlustab taastuvenergia kõikumisi, toetab sageduse reguleerimist ja võimaldab börsikaubandust." },
+      { img: "/assets/case-utility-farm.png", tag: "Kommunaaltase", title: "Megavatilaadne konteiner-alajaam", desc: "Suure tihedusega 20-jalased vedelikjahutusega konteinerid tsentraliseeritud EMS pilvemonitooringuga." }
     ],
     hubs: ["Saksamaa — Berliin ja Frankfurt", "Holland — Rotterdam", "Tšehhi — Brno", "Hispaania — Barcelona", "Itaalia — Milano", "Austria", "Bulgaaria", "Saudi Araabia — Riyadh", "Malaisia — Kuala Lumpur", "Austraalia — Sydney", "Shenzhen (pea- ja R&D keskus)"]
   },

@@ -146,10 +146,10 @@ window.I18N_DATA.lt = {
     title: "Vartotojų pusė, gamybos pusė ir 12 užsienio padalinių",
     subtitle: "Aptarnaujame 250+ įmonių 45+ šalyse, turėdami 12 filialų ir bendrų įmonių (JV) 113 šalyse/regionuose.",
     items: [
-      { img: "assets/case-cabinets-01.png", tag: "Vartotojų pusė · PV + ESS", title: "C&I saulės jėgainių ir kaupiklių spintos", desc: "Piko ir nepiko tarifų arbitražas, savarankiškas vartojimas, galios mokesčių mažinimas ir avarinis atsarginis maitinimas." },
-      { img: "assets/case-substation.png", tag: "Tinklas ir pramonė", title: "Kelių spintų pastotės klasteris", desc: "Modulinės lauko spintų masyvai transformatorių galios palaikymui ir paklausos valdymui." },
-      { img: "assets/case-containers-01.png", tag: "Gamybos pusė", title: "Vėjo ir saulės energijos konteinerinė BESS", desc: "Išlygina atsinaujinančių išteklių svyravimus, palaiko dažnio reguliavimą ir įgalina prekybą energijos biržoje." },
-      { img: "assets/case-utility-farm.png", tag: "Komunalinis mastas", title: "MW lygio konteinerinė stotis", desc: "Didelio tankio 20 pėdų skysčiu aušinami konteineriai su centralizuotu EMS debesų monitoringu." }
+      { img: "/assets/case-cabinets-01.png", tag: "Vartotojų pusė · PV + ESS", title: "C&I saulės jėgainių ir kaupiklių spintos", desc: "Piko ir nepiko tarifų arbitražas, savarankiškas vartojimas, galios mokesčių mažinimas ir avarinis atsarginis maitinimas." },
+      { img: "/assets/case-substation.png", tag: "Tinklas ir pramonė", title: "Kelių spintų pastotės klasteris", desc: "Modulinės lauko spintų masyvai transformatorių galios palaikymui ir paklausos valdymui." },
+      { img: "/assets/case-containers-01.png", tag: "Gamybos pusė", title: "Vėjo ir saulės energijos konteinerinė BESS", desc: "Išlygina atsinaujinančių išteklių svyravimus, palaiko dažnio reguliavimą ir įgalina prekybą energijos biržoje." },
+      { img: "/assets/case-utility-farm.png", tag: "Komunalinis mastas", title: "MW lygio konteinerinė stotis", desc: "Didelio tankio 20 pėdų skysčiu aušinami konteineriai su centralizuotu EMS debesų monitoringu." }
     ],
     hubs: ["Vokietija – Berlynas ir Frankfurtas", "Nyderlandai – Roterdamas", "Čekija – Brno", "Ispanija – Barselona", "Italija – Milanas", "Austrija", "Bulgarija", "Saudo Arabija – Rijadas", "Malaizija – Kvala Lumpūras", "Australija – Sidnėjus", "Šendženas (Būstinė ir R&D)"]
   },

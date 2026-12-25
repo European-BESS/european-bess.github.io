@@ -146,10 +146,10 @@ window.I18N_DATA.nl = {
     title: "Verbruikerszijde, Opwekkingszijde & 12 Internationale Hubs",
     subtitle: "Bediening van 250+ ondernemingen in 45+ landen met 12 vestigingen & JV's in 113 landen/regio's.",
     items: [
-      { img: "assets/case-cabinets-01.png", tag: "Verbruikerszijde · PV + ESS", title: "C&I PV-Opslagkasten", desc: "Piek-dal arbitrage, eigen verbruik, vermindering van capaciteitstarieven en noodstroom." },
-      { img: "assets/case-substation.png", tag: "Net & Industrie", title: "Multi-Kast Onderstation Cluster", desc: "Modulaire outdoor kastopstellingen voor transformatorcapaciteitsondersteuning en respons op vraag." },
-      { img: "assets/case-containers-01.png", tag: "Opwekkingszijde", title: "Wind & Zonne-energie Container BESS", desc: "Vlakt variabiliteit van hernieuwbare energie af, ondersteunt frequentieregeling en maakt spotmarkt-handel mogelijk." },
-      { img: "assets/case-utility-farm.png", tag: "Utility-Schaal", title: "MW-Schaal Container Station", desc: "Dichtbezette 20ft vloeistofgekoelde containers met gecentraliseerde EMS-cloudmonitoring." }
+      { img: "/assets/case-cabinets-01.png", tag: "Verbruikerszijde · PV + ESS", title: "C&I PV-Opslagkasten", desc: "Piek-dal arbitrage, eigen verbruik, vermindering van capaciteitstarieven en noodstroom." },
+      { img: "/assets/case-substation.png", tag: "Net & Industrie", title: "Multi-Kast Onderstation Cluster", desc: "Modulaire outdoor kastopstellingen voor transformatorcapaciteitsondersteuning en respons op vraag." },
+      { img: "/assets/case-containers-01.png", tag: "Opwekkingszijde", title: "Wind & Zonne-energie Container BESS", desc: "Vlakt variabiliteit van hernieuwbare energie af, ondersteunt frequentieregeling en maakt spotmarkt-handel mogelijk." },
+      { img: "/assets/case-utility-farm.png", tag: "Utility-Schaal", title: "MW-Schaal Container Station", desc: "Dichtbezette 20ft vloeistofgekoelde containers met gecentraliseerde EMS-cloudmonitoring." }
     ],
     hubs: ["Duitsland — Berlijn & Frankfurt", "Nederland — Rotterdam", "Tsjechië — Brno", "Spanje — Barcelona", "Italië — Milaan", "Oostenrijk", "Bulgarije", "Saoedi-Arabië — Riyad", "Maleisië — Kuala Lumpur", "Australië — Sydney", "Shenzhen (Hoofdkantoor & O&D)"]
   },

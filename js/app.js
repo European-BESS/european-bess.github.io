@@ -12,37 +12,15 @@
   const data = i18nRoot[CURRENT_LANG] || i18nRoot.en || {};
   const domain = (window.KONJA_DOMAIN || "https://konjabess.com").replace(/\/+$/, "");
 
-  // Detect whether current page is inside a language subdirectory (e.g. /de/, /fr/)
-  const pathParts = window.location.pathname.split("/").filter(Boolean);
-  const langCodesSet = new Set(languages.map((l) => l.code));
-  const isLangSubdir =
-    pathParts.length > 0 &&
-    langCodesSet.has(pathParts[pathParts.length - 1]) &&
-    !window.location.pathname.endsWith(".html");
-  const assetPrefix = isLangSubdir ? "../" : "";
-
-  const escapeHtml = (str) =>
-    String(str ?? "")
-      .replace(/&/g, "&amp;")
-      .replace(/</g, "&lt;")
-      .replace(/>/g, "&gt;")
-      .replace(/"/g, "&quot;")
-      .replace(/'/g, "&#39;");
-
-  const sanitizeUrl = (url, fallback = "#") => {
-    const raw = String(url ?? "").trim();
-    if (!raw) return fallback;
-    if (/^(https?:\/\/|mailto:|tel:|#)/i.test(raw)) return raw;
-    if (raw.startsWith("data:image/")) return raw;
-    return fallback;
-  };
-
-  const resolveAssetSrc = (src) => {
+    const resolveAssetSrc = (src) => {
     const raw = String(src ?? "").trim();
-    if (!raw) return `${assetPrefix}assets/global-network.png`;
+    if (!raw) return "/assets/global-network.png";
     if (/^(https?:\/\/|data:|blob:)/i.test(raw)) return raw;
-    const cleaned = raw.replace(/^\/+/, "").replace(/^(\.\.\/)+/, "");
-    return `${assetPrefix}${cleaned}`;
+    const cleaned = raw
+      .replace(/^\/+/, "")
+      .replace(/^(\.\.\/)+/, "")
+      .replace(/^(?:[a-z]{2}(?:-[A-Z]{2})?\/)+(?=assets\/)/i, "");
+    return `/${cleaned}`;
   };
 
   const dir = (data && data.dir) || (currentLangObj && currentLangObj.dir) || "ltr";

@@ -146,10 +146,10 @@ window.I18N_DATA.lv = {
     title: "Patērētāju puse, ražošanas puse un 12 aizjūras centri",
     subtitle: "Apkalpojam 250+ uzņēmumus vairāk nekā 45 valstīs, ar 12 filiālēm un kopuzņēmumiem 113 valstīs/reģionos.",
     items: [
-      { img: "assets/case-cabinets-01.png", tag: "Patērētāju puse · PV + ESS", title: "C&I Saules enerģijas uzglabāšanas skapji", desc: "Maksimālās un minimālās slodzes tarifa arbitrāža, pašpatēriņš, jaudas maksas samazināšana un avārijas rezerve." },
-      { img: "assets/case-substation.png", tag: "Tīkls un rūpniecība", title: "Vairāku skapju apakšstacijas klasteris", desc: "Modulāri āra skapju masīvi transformatora jaudas atbalstam un pieprasījumreaģēšanai." },
-      { img: "assets/case-containers-01.png", tag: "Ražošanas puse", title: "Vēja un saules enerģijas konteineru BESS", desc: "Izlīdzina atjaunojamās enerģijas svārstības, atbalsta frekvences regulēšanu un nodrošina tirdzniecību biržā." },
-      { img: "assets/case-utility-farm.png", tag: "Komunālo pakalpojumu mērogs", title: "MW mēroga konteineru stacija", desc: "Augsta blīvuma 20 pēdu šķidrumdzeses konteineri ar centralizētu EMS mākoņuzraudzību." }
+      { img: "/assets/case-cabinets-01.png", tag: "Patērētāju puse · PV + ESS", title: "C&I Saules enerģijas uzglabāšanas skapji", desc: "Maksimālās un minimālās slodzes tarifa arbitrāža, pašpatēriņš, jaudas maksas samazināšana un avārijas rezerve." },
+      { img: "/assets/case-substation.png", tag: "Tīkls un rūpniecība", title: "Vairāku skapju apakšstacijas klasteris", desc: "Modulāri āra skapju masīvi transformatora jaudas atbalstam un pieprasījumreaģēšanai." },
+      { img: "/assets/case-containers-01.png", tag: "Ražošanas puse", title: "Vēja un saules enerģijas konteineru BESS", desc: "Izlīdzina atjaunojamās enerģijas svārstības, atbalsta frekvences regulēšanu un nodrošina tirdzniecību biržā." },
+      { img: "/assets/case-utility-farm.png", tag: "Komunālo pakalpojumu mērogs", title: "MW mēroga konteineru stacija", desc: "Augsta blīvuma 20 pēdu šķidrumdzeses konteineri ar centralizētu EMS mākoņuzraudzību." }
     ],
     hubs: ["Vācija — Berlīne un Frankfurte", "Nīderlande — Roterdama", "Čehija — Brno", "Spānija — Barselona", "Itālija — Milāna", "Austrija", "Bulgārija", "Saūda Arābija — Rijāda", "Malaizija — Kualalumpura", "Austrālija — Sidneja", "Shenzhen (Galvenais birojs un P&A)"]
   },

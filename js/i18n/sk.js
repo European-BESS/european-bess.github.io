@@ -146,10 +146,10 @@ window.I18N_DATA.sk = {
     title: "Strana spotrebiteľa, strana výroby a 12 zámorských pobočiek",
     subtitle: "Obsluhujeme 250+ podnikov v 45+ krajinách s 12 pobočkami a spoločnými podnikmi v 113 krajinách/regiónoch.",
     items: [
-      { img: "assets/case-cabinets-01.png", tag: "Strana spotrebiteľa · FVE + ESS", title: "Komerčné FVE úložiská (C&I)", desc: "Arbitráž špička-sedlo, vlastná spotreba, zníženie poplatkov za rezervovanú kapacitu a núdzové zálohovanie." },
-      { img: "assets/case-substation.png", tag: "Sieť a priemysel", title: "Klastre viacerých skríň pre rozvodne", desc: "Modulárne vonkajšie zostavy skríň pre podporu kapacity transformátorov a riadenie dopytu." },
-      { img: "assets/case-containers-01.png", tag: "Strana výroby", title: "Kontajnerové BESS pre veterné a solárne elektrárne", desc: "Vyrovnáva kolísanie obnoviteľných zdrojov, podporuje reguláciu frekvencie a umožňuje obchodovanie na spotovom trhu." },
-      { img: "assets/case-utility-farm.png", tag: "Veľkokapacitné (Utility Scale)", title: "Kontajnerová stanica v MW mierke", desc: "Vysokohustotné 20-stopové kvapalinou chladené kontajnery s centralizovaným cloudovým monitorovaním EMS." }
+      { img: "/assets/case-cabinets-01.png", tag: "Strana spotrebiteľa · FVE + ESS", title: "Komerčné FVE úložiská (C&I)", desc: "Arbitráž špička-sedlo, vlastná spotreba, zníženie poplatkov za rezervovanú kapacitu a núdzové zálohovanie." },
+      { img: "/assets/case-substation.png", tag: "Sieť a priemysel", title: "Klastre viacerých skríň pre rozvodne", desc: "Modulárne vonkajšie zostavy skríň pre podporu kapacity transformátorov a riadenie dopytu." },
+      { img: "/assets/case-containers-01.png", tag: "Strana výroby", title: "Kontajnerové BESS pre veterné a solárne elektrárne", desc: "Vyrovnáva kolísanie obnoviteľných zdrojov, podporuje reguláciu frekvencie a umožňuje obchodovanie na spotovom trhu." },
+      { img: "/assets/case-utility-farm.png", tag: "Veľkokapacitné (Utility Scale)", title: "Kontajnerová stanica v MW mierke", desc: "Vysokohustotné 20-stopové kvapalinou chladené kontajnery s centralizovaným cloudovým monitorovaním EMS." }
     ],
     hubs: ["Nemecko — Berlín a Frankfurt", "Holandsko — Rotterdam", "Česko — Brno", "Španielsko — Barcelona", "Taliansko — Miláno", "Rakúsko", "Bulharsko", "Saudská Arábia — Riad", "Malajzia — Kuala Lumpur", "Austrália — Sydney", "Šen-čen (Sídlo a VaV)"]
   },

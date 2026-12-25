@@ -146,10 +146,10 @@ window.I18N_DATA.no = {
     title: "Forbrukerside, produksjonsside og 12 utenlandske knutepunkter",
     subtitle: "Betjener 250+ bedrifter på tvers av 45+ land med 12 avdelinger og JV-er i 113 land/regioner.",
     items: [
-      { img: "assets/case-cabinets-01.png", tag: "Forbrukerside · PV + ESS", title: "Nærings- og industriskap for sol- og energilagring", desc: "Topp--bunn-prisarbitrasje, egenforbruk, reduksjon av kapasitetsavgift og nødstrømsreserve." },
-      { img: "assets/case-substation.png", tag: "Nett og industri", title: "Transformatorstasjonklynge med flerskapsløsning", desc: "Modulære utendørsskap for transformatorkapasitetsstøtte og etterspørselsrespons." },
-      { img: "assets/case-containers-01.png", tag: "Produksjonsside", title: "Containerbasert BESS for vind- og solenergi", desc: "Utjevner fornybarvariasjon, støtter frekvensregulering og muliggjør spotmarkedshandel." },
-      { img: "assets/case-utility-farm.png", tag: "Forsyningsskala", title: "MW-skala containerstasjon", desc: "Høytette 20-fot væskekjølte containere med sentralisert EMS-skyovervåking." }
+      { img: "/assets/case-cabinets-01.png", tag: "Forbrukerside · PV + ESS", title: "Nærings- og industriskap for sol- og energilagring", desc: "Topp--bunn-prisarbitrasje, egenforbruk, reduksjon av kapasitetsavgift og nødstrømsreserve." },
+      { img: "/assets/case-substation.png", tag: "Nett og industri", title: "Transformatorstasjonklynge med flerskapsløsning", desc: "Modulære utendørsskap for transformatorkapasitetsstøtte og etterspørselsrespons." },
+      { img: "/assets/case-containers-01.png", tag: "Produksjonsside", title: "Containerbasert BESS for vind- og solenergi", desc: "Utjevner fornybarvariasjon, støtter frekvensregulering og muliggjør spotmarkedshandel." },
+      { img: "/assets/case-utility-farm.png", tag: "Forsyningsskala", title: "MW-skala containerstasjon", desc: "Høytette 20-fot væskekjølte containere med sentralisert EMS-skyovervåking." }
     ],
     hubs: ["Tyskland — Berlin og Frankfurt", "Nederland — Rotterdam", "Tsjekkia — Brno", "Spania — Barcelona", "Italia — Milano", "Østerrike", "Bulgaria", "Saudi-Arabia — Riyadh", "Malaysia — Kuala Lumpur", "Australia — Sydney", "Shenzhen (Hovedkontor og FoU)"]
   },

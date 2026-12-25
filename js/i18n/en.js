@@ -146,10 +146,10 @@ window.I18N_DATA.en = {
     title: "User Side, Generation Side & 12 Overseas Hubs",
     subtitle: "Serving 250+ enterprises across 45+ countries with 12 branches & JVs in 113 countries/regions.",
     items: [
-      { img: "assets/case-cabinets-01.png", tag: "User Side · PV + ESS", title: "C&I PV-Storage Cabinets", desc: "Peak-valley arbitrage, self-consumption, capacity fee reduction, and emergency backup." },
-      { img: "assets/case-substation.png", tag: "Grid & Industrial", title: "Multi-Cabinet Substation Cluster", desc: "Modular outdoor cabinet arrays for transformer capacity support and demand response." },
-      { img: "assets/case-containers-01.png", tag: "Generation Side", title: "Wind & Solar Container BESS", desc: "Smooths renewable variability, supports frequency regulation, and enables spot trading." },
-      { img: "assets/case-utility-farm.png", tag: "Utility Scale", title: "MW-Scale Container Station", desc: "High-density 20ft liquid-cooled containers with centralized EMS cloud monitoring." }
+      { img: "/assets/case-cabinets-01.png", tag: "User Side · PV + ESS", title: "C&I PV-Storage Cabinets", desc: "Peak-valley arbitrage, self-consumption, capacity fee reduction, and emergency backup." },
+      { img: "/assets/case-substation.png", tag: "Grid & Industrial", title: "Multi-Cabinet Substation Cluster", desc: "Modular outdoor cabinet arrays for transformer capacity support and demand response." },
+      { img: "/assets/case-containers-01.png", tag: "Generation Side", title: "Wind & Solar Container BESS", desc: "Smooths renewable variability, supports frequency regulation, and enables spot trading." },
+      { img: "/assets/case-utility-farm.png", tag: "Utility Scale", title: "MW-Scale Container Station", desc: "High-density 20ft liquid-cooled containers with centralized EMS cloud monitoring." }
     ],
     hubs: ["Germany — Berlin & Frankfurt", "Netherlands — Rotterdam", "Czechia — Brno", "Spain — Barcelona", "Italy — Milan", "Austria", "Bulgaria", "Saudi Arabia — Riyadh", "Malaysia — Kuala Lumpur", "Australia — Sydney", "Shenzhen (HQ & R&D)"]
   },

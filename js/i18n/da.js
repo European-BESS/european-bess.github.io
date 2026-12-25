@@ -146,10 +146,10 @@ window.I18N_DATA.da = {
     title: "Forbrugerside, Generationsside & 12 Oversøiske Knudepunkter",
     subtitle: "Betjener 250+ virksomheder på tværs af 45+ lande med 12 filialer og JV'er i 113 lande/regioner.",
     items: [
-      { img: "assets/case-cabinets-01.png", tag: "Forbrugerside · PV + ESS", title: "C&I PV-Lagringsskabe", desc: "Top-bund-arbitrage, eget forbrug, reduktion af effektgebyrer og nødbackup." },
-      { img: "assets/case-substation.png", tag: "Net & Industri", title: "Multiskabs-transformatorstation", desc: "Modulære udendørs skabsklynger til transformer-kapacitetsstøtte og efterspørgselsrespons." },
-      { img: "assets/case-containers-01.png", tag: "Generationsside", title: "Vind- & Solcellecontainer BESS", desc: "Udæmper udsving i vedvarende energi, understøtter frekvensregulering og muliggør spothandel." },
-      { img: "assets/case-utility-farm.png", tag: "Forsyningsskala", title: "MW-skala Containerstation", desc: "Højdensitets 20ft væskekølede containere med centraliseret EMS-skyovervågning." }
+      { img: "/assets/case-cabinets-01.png", tag: "Forbrugerside · PV + ESS", title: "C&I PV-Lagringsskabe", desc: "Top-bund-arbitrage, eget forbrug, reduktion af effektgebyrer og nødbackup." },
+      { img: "/assets/case-substation.png", tag: "Net & Industri", title: "Multiskabs-transformatorstation", desc: "Modulære udendørs skabsklynger til transformer-kapacitetsstøtte og efterspørgselsrespons." },
+      { img: "/assets/case-containers-01.png", tag: "Generationsside", title: "Vind- & Solcellecontainer BESS", desc: "Udæmper udsving i vedvarende energi, understøtter frekvensregulering og muliggør spothandel." },
+      { img: "/assets/case-utility-farm.png", tag: "Forsyningsskala", title: "MW-skala Containerstation", desc: "Højdensitets 20ft væskekølede containere med centraliseret EMS-skyovervågning." }
     ],
     hubs: ["Tyskland — Berlin & Frankfurt", "Holland — Rotterdam", "Tjekkiet — Brno", "Spanien — Barcelona", "Italien — Milano", "Østrig", "Bulgarien", "Saudi-Arabien — Riyadh", "Malaysia — Kuala Lumpur", "Australien — Sydney", "Shenzhen (Hovedkvarter & R&D)"]
   },

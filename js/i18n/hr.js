@@ -146,10 +146,10 @@ window.I18N_DATA.hr = {
     title: "Strana potrošača, strana proizvodnje i 12 prekomorskih centara",
     subtitle: "Usluživanje 250+ poduzeća u 45+ zemalja s 12 podružnica i JV-a u 113 zemalja/regija.",
     items: [
-      { img: "assets/case-cabinets-01.png", tag: "Strana potrošača · PV + ESS", title: "C&I fotonaponski spremnici energije", desc: "Arbitraža vršnog opterećenja, vlastita potrošnja, smanjenje troškova kapaciteta i hitna rezerva." },
-      { img: "assets/case-substation.png", tag: "Mreža i industrija", title: "Klaster trafostanice s više ormara", desc: "Modularni vanjski nizovi ormara za podršku kapacitetu transformatora i odziv na potražnju." },
-      { img: "assets/case-containers-01.png", tag: "Strana proizvodnje", title: "Kontejnerski BESS za vjetroelektrane i solarne elektrane", desc: "Ublažava varijabilnost obnovljivih izvora, podržava regulaciju frekvencije i omogućuje spot trgovanje." },
-      { img: "assets/case-utility-farm.png", tag: "Komunalna razmjera", title: "Kontejnerska stanica MW-skale", desc: "Kontejneri visoke gustoće od 20 stopa s tekućim hlađenjem i centraliziranim EMS oblak nadzorom." }
+      { img: "/assets/case-cabinets-01.png", tag: "Strana potrošača · PV + ESS", title: "C&I fotonaponski spremnici energije", desc: "Arbitraža vršnog opterećenja, vlastita potrošnja, smanjenje troškova kapaciteta i hitna rezerva." },
+      { img: "/assets/case-substation.png", tag: "Mreža i industrija", title: "Klaster trafostanice s više ormara", desc: "Modularni vanjski nizovi ormara za podršku kapacitetu transformatora i odziv na potražnju." },
+      { img: "/assets/case-containers-01.png", tag: "Strana proizvodnje", title: "Kontejnerski BESS za vjetroelektrane i solarne elektrane", desc: "Ublažava varijabilnost obnovljivih izvora, podržava regulaciju frekvencije i omogućuje spot trgovanje." },
+      { img: "/assets/case-utility-farm.png", tag: "Komunalna razmjera", title: "Kontejnerska stanica MW-skale", desc: "Kontejneri visoke gustoće od 20 stopa s tekućim hlađenjem i centraliziranim EMS oblak nadzorom." }
     ],
     hubs: ["Njemačka — Berlin i Frankfurt", "Nizozemska — Rotterdam", "Češka — Brno", "Španjolska — Barcelona", "Italija — Milano", "Austrija", "Bugarska", "Saudijska Arabija — Rijad", "Malezija — Kuala Lumpur", "Australija — Sydney", "Shenzhen (Središte i I&R)"]
   },

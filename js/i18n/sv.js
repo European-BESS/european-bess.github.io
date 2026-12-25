@@ -146,10 +146,10 @@ window.I18N_DATA.sv = {
     title: "Användarsidan, generationssidan & 12 utländska nav",
     subtitle: "Betjänar över 250 företag i mer än 45 länder med 12 filialer och samriskföretag i 113 länder/regioner.",
     items: [
-      { img: "assets/case-cabinets-01.png", tag: "Användarsida · Solceller + ESS", title: "C&I Solcells- och lagringsskåp", desc: "Effekttoppsutjämning, egenförbrukning, minskning av abonnemangsavgifter och nödbackup." },
-      { img: "assets/case-substation.png", tag: "Nät & Industri", title: "Flerskåps-transformatorstation", desc: "Modulära utomhusskåp för transformatorkapacitetsstöd och efterfrågestyrning." },
-      { img: "assets/case-containers-01.png", tag: "Generationssida", title: "Vind- och solcellscontainer BESS", desc: "Utjämnar variationer i förnybar energi, stöder frekvensreglering och möjliggör spotthandel." },
-      { img: "assets/case-utility-farm.png", tag: "Storskalig energiproduktion", title: "MW-skala containerstation", desc: "Högdensitets 20-fots vätskekylda containrar med centraliserad molnövervakning via EMS." }
+      { img: "/assets/case-cabinets-01.png", tag: "Användarsida · Solceller + ESS", title: "C&I Solcells- och lagringsskåp", desc: "Effekttoppsutjämning, egenförbrukning, minskning av abonnemangsavgifter och nödbackup." },
+      { img: "/assets/case-substation.png", tag: "Nät & Industri", title: "Flerskåps-transformatorstation", desc: "Modulära utomhusskåp för transformatorkapacitetsstöd och efterfrågestyrning." },
+      { img: "/assets/case-containers-01.png", tag: "Generationssida", title: "Vind- och solcellscontainer BESS", desc: "Utjämnar variationer i förnybar energi, stöder frekvensreglering och möjliggör spotthandel." },
+      { img: "/assets/case-utility-farm.png", tag: "Storskalig energiproduktion", title: "MW-skala containerstation", desc: "Högdensitets 20-fots vätskekylda containrar med centraliserad molnövervakning via EMS." }
     ],
     hubs: ["Tyskland — Berlin & Frankfurt", "Nederländerna — Rotterdam", "Tjeckien — Brno", "Spanien — Barcelona", "Italien — Milano", "Österrike", "Bulgarien", "Saudiarabien — Riyadh", "Malaysia — Kuala Lumpur", "Australien — Sydney", "Shenzhen (Huvudkontor & FoU)"]
   },

@@ -146,10 +146,10 @@ window.I18N_DATA.hu = {
     title: "Fogyasztói oldal, energiatermelői oldal és 12 tengerentúli központ",
     subtitle: "Több mint 250 vállalat kiszolgálása 45+ országban, 12 leányvállalattal és vegyesvállalattal 113 országban/régióban.",
     items: [
-      { img: "assets/case-cabinets-01.png", tag: "Fogyasztói oldal · PV + ESS", title: "C&I napelemes-tárolós szekrények", desc: "Csúcsidőszaki arbitrázs, saját fogyasztás, teljesítménydíj-csökkentés és vészhelyzeti tartalék." },
-      { img: "assets/case-substation.png", tag: "Hálózati és ipari", title: "Többszekrényes alállomási klaszter", desc: "Moduláris kültéri szekrénycsoportok transzformátorkapacitás-támogatáshoz és keresletoldali válaszadáshoz." },
-      { img: "assets/case-containers-01.png", tag: "Energiatermelői oldal", title: "Szél- és napelemparki konténeres BESS", desc: "Kiegyenlíti a megújuló energia ingadozását, támogatja a frekvenciaszabályozást és lehetővé teszi a spot piacon való kereskedést." },
-      { img: "assets/case-utility-farm.png", tag: "Közüzemi méret", title: "MW-méretű konténeres állomás", desc: "Nagy sűrűségű 20 lábas folyadékhűtéses konténerek centralizált EMS felhőalapú felügyelettel." }
+      { img: "/assets/case-cabinets-01.png", tag: "Fogyasztói oldal · PV + ESS", title: "C&I napelemes-tárolós szekrények", desc: "Csúcsidőszaki arbitrázs, saját fogyasztás, teljesítménydíj-csökkentés és vészhelyzeti tartalék." },
+      { img: "/assets/case-substation.png", tag: "Hálózati és ipari", title: "Többszekrényes alállomási klaszter", desc: "Moduláris kültéri szekrénycsoportok transzformátorkapacitás-támogatáshoz és keresletoldali válaszadáshoz." },
+      { img: "/assets/case-containers-01.png", tag: "Energiatermelői oldal", title: "Szél- és napelemparki konténeres BESS", desc: "Kiegyenlíti a megújuló energia ingadozását, támogatja a frekvenciaszabályozást és lehetővé teszi a spot piacon való kereskedést." },
+      { img: "/assets/case-utility-farm.png", tag: "Közüzemi méret", title: "MW-méretű konténeres állomás", desc: "Nagy sűrűségű 20 lábas folyadékhűtéses konténerek centralizált EMS felhőalapú felügyelettel." }
     ],
     hubs: ["Németország — Berlin és Frankfurt", "Hollandia — Rotterdam", "Csehország — Brno", "Spanyolország — Barcelona", "Olaszország — Milánó", "Ausztria", "Bulgária", "Szaúd-Arábia — Rijád", "Malajzia — Kuala Lumpur", "Ausztrália — Sydney", "Sencsen (Központ és K+F)"]
   },

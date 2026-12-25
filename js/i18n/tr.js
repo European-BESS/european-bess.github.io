@@ -146,10 +146,10 @@ window.I18N_DATA.tr = {
     title: "Kullanıcı Tarafı, Üretim Tarafı ve 12 Yurtdışı Merkez",
     subtitle: "113 ülke/bölgede 12 şube ve ortak girişim ile 45+ ülkede 250+ işletmeye hizmet veriyoruz.",
     items: [
-      { img: "assets/case-cabinets-01.png", tag: "Kullanıcı Tarafı · PV + ESS", title: "C&I PV-Depolama Kabinleri", desc: "Puant-düşük tarife arbitrajı, öz tüketim, güç bedeli indirimi ve acil durum yedeklemesi." },
-      { img: "assets/case-substation.png", tag: "Şebeke ve Endüstriyel", title: "Çoklu Kabin Trafo Merkezi Kümesi", desc: "Trafo kapasite desteği ve talep yönetimi için modüler dış mekan kabin dizileri." },
-      { img: "assets/case-containers-01.png", tag: "Üretim Tarafı", title: "Rüzgar ve Güneş Konteyner BESS", desc: "Yenilenebilir enerji dalgalanmalarını dengeler, frekans düzenlemesini destekler ve spot piyasa ticareti sağlar." },
-      { img: "assets/case-utility-farm.png", tag: "Şebeke Ölçeği", title: "MW Ölçeğinde Konteyner İstasyonu", desc: "Merkezi EMS bulut izleme özellikli yüksek yoğunluklu 20ft sıvı soğutmalı konteynerler." }
+      { img: "/assets/case-cabinets-01.png", tag: "Kullanıcı Tarafı · PV + ESS", title: "C&I PV-Depolama Kabinleri", desc: "Puant-düşük tarife arbitrajı, öz tüketim, güç bedeli indirimi ve acil durum yedeklemesi." },
+      { img: "/assets/case-substation.png", tag: "Şebeke ve Endüstriyel", title: "Çoklu Kabin Trafo Merkezi Kümesi", desc: "Trafo kapasite desteği ve talep yönetimi için modüler dış mekan kabin dizileri." },
+      { img: "/assets/case-containers-01.png", tag: "Üretim Tarafı", title: "Rüzgar ve Güneş Konteyner BESS", desc: "Yenilenebilir enerji dalgalanmalarını dengeler, frekans düzenlemesini destekler ve spot piyasa ticareti sağlar." },
+      { img: "/assets/case-utility-farm.png", tag: "Şebeke Ölçeği", title: "MW Ölçeğinde Konteyner İstasyonu", desc: "Merkezi EMS bulut izleme özellikli yüksek yoğunluklu 20ft sıvı soğutmalı konteynerler." }
     ],
     hubs: ["Almanya — Berlin ve Frankfurt", "Hollanda — Rotterdam", "Çek Cumhuriyeti — Brno", "İspanya — Barselona", "İtalya — Milano", "Avusturya", "Bulgaristan", "Suudi Arabistan — Riyad", "Malezya — Kuala Lumpur", "Avustralya — Sidney", "Shenzhen (Merkez ve Ar-Ge)"]
   },

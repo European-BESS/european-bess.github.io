@@ -146,10 +146,10 @@ window.I18N_DATA.es = {
     title: "Lado del usuario, lado de la generación y 12 centros en el extranjero",
     subtitle: "Dando servicio a más de 250 empresas en más de 45 países con 12 sucursales y empresas conjuntas en 113 países/regiones.",
     items: [
-      { img: "assets/case-cabinets-01.png", tag: "Lado del usuario · FV + ESS", title: "Armarios fotovoltaicos y de almacenamiento C&I", desc: "Arbitraje pico-valle, autoconsumo, reducción de cargos por demanda y respaldo de emergencia." },
-      { img: "assets/case-substation.png", tag: "Red e industrial", title: "Clúster de subestación de múltiples armarios", desc: "Matrices de armarios modulares para exteriores para soporte de capacidad de transformadores y respuesta a la demanda." },
-      { img: "assets/case-containers-01.png", tag: "Lado de la generación", title: "BESS en contenedor para energía eólica y solar", desc: "Suaviza la variabilidad renovable, apoya la regulación de frecuencia y permite el comercio en el mercado diario." },
-      { img: "assets/case-utility-farm.png", tag: "Gran escala (Utility Scale)", title: "Estación en contenedor a escala MW", desc: "Contenedores refrigerados por líquido de 20 pies de alta densidad con monitorización en la nube EMS centralizada." }
+      { img: "/assets/case-cabinets-01.png", tag: "Lado del usuario · FV + ESS", title: "Armarios fotovoltaicos y de almacenamiento C&I", desc: "Arbitraje pico-valle, autoconsumo, reducción de cargos por demanda y respaldo de emergencia." },
+      { img: "/assets/case-substation.png", tag: "Red e industrial", title: "Clúster de subestación de múltiples armarios", desc: "Matrices de armarios modulares para exteriores para soporte de capacidad de transformadores y respuesta a la demanda." },
+      { img: "/assets/case-containers-01.png", tag: "Lado de la generación", title: "BESS en contenedor para energía eólica y solar", desc: "Suaviza la variabilidad renovable, apoya la regulación de frecuencia y permite el comercio en el mercado diario." },
+      { img: "/assets/case-utility-farm.png", tag: "Gran escala (Utility Scale)", title: "Estación en contenedor a escala MW", desc: "Contenedores refrigerados por líquido de 20 pies de alta densidad con monitorización en la nube EMS centralizada." }
     ],
     hubs: ["Alemania — Berlín y Fráncfort", "Países Bajos — Róterdam", "Chequia — Brno", "España — Barcelona", "Italia — Milán", "Austria", "Bulgaria", "Arabia Saudí — Riad", "Malasia — Kuala Lumpur", "Australia — Sídney", "Shenzhen (Sede central y I+D)"]
   },
