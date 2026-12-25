@@ -1,0 +1,224 @@
+/* KONJA POWER - konjabess.com v3 (Compact Engineering Layout) */
+:root {
+  --konja-blue: #0057E7;
+  --konja-blue-dark: #0041B3;
+  --konja-green: #00B86B;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans Arabic', sans-serif;
+}
+
+body {
+  color: #0F172A;
+  background-color: #FFFFFF;
+  -webkit-font-smoothing: antialiased;
+}
+
+.engineering-grid {
+  background-image:
+    linear-gradient(to right, rgba(15, 23, 42, 0.032) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(15, 23, 42, 0.032) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+
+.brand-gradient-text {
+  background: linear-gradient(95deg, #0057E7 0%, #00B86B 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.lang-dropdown-menu {
+  max-height: 320px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: #94A3B8 #F1F5F9;
+}
+
+.lang-dropdown-menu::-webkit-scrollbar { width: 7px; }
+.lang-dropdown-menu::-webkit-scrollbar-track { background: #F1F5F9; border-radius: 9999px; }
+.lang-dropdown-menu::-webkit-scrollbar-thumb { background-color: #94A3B8; border-radius: 9999px; }
+
+.filter-btn.active {
+  background-color: #0F172A;
+  color: #FFFFFF;
+  border-color: #0F172A;
+}
+
+.hp-field {
+  position: absolute !important;
+  left: -9999px !important;
+  width: 1px !important;
+  height: 1px !important;
+  overflow: hidden !important;
+}
+
+html[dir="rtl"] body { text-align: right; }
+html[dir="rtl"] .lang-dropdown-pos { right: auto; left: 0; }
+html[dir="ltr"] .lang-dropdown-pos { right: 0; left: auto; }
+html[dir="rtl"] .floating-actions { right: auto; left: 1.25rem; }
+html[dir="ltr"] .floating-actions { right: 1.25rem; left: auto; }
+html[dir="rtl"] input,
+html[dir="rtl"] select,
+html[dir="rtl"] textarea { text-align: right; }
+
+/* === KONJA_STYLE_ENHANCE_V1 === */
+:root {
+  --kj-lavender: #a18cd1;
+  --kj-blush: #fbc2eb;
+  --kj-glass-bg: rgba(255, 255, 255, 0.58);
+  --kj-glass-border: rgba(161, 140, 209, 0.42);
+}
+
+/* 1. Clearly visible multi-point radial gradient atmosphere (#a18cd1 & #fbc2eb) */
+body {
+  position: relative;
+  background-color: #f8f6fc;
+  background-image:
+    radial-gradient(at 6% 10%, rgba(161, 140, 209, 0.30) 0px, transparent 48%),
+    radial-gradient(at 94% 14%, rgba(251, 194, 235, 0.34) 0px, transparent 46%),
+    radial-gradient(at 48% 58%, rgba(161, 140, 209, 0.16) 0px, transparent 52%),
+    radial-gradient(at 12% 86%, rgba(251, 194, 235, 0.26) 0px, transparent 48%),
+    radial-gradient(at 88% 82%, rgba(161, 140, 209, 0.22) 0px, transparent 46%);
+  background-attachment: fixed;
+}
+
+/* 2. Subtle SVG micro-noise grain overlay */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  opacity: 0.055;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+header, main, footer {
+  position: relative;
+  z-index: 1;
+}
+
+/* Make Tailwind solid white sections slightly translucent so the aurora shows through */
+main > section.bg-white,
+section#about,
+section#products,
+section#inquiry {
+  background-color: rgba(255, 255, 255, 0.42) !important;
+}
+
+/* 3. Linear gradient wash + fine engineering grid on hero */
+.engineering-grid {
+  background-color: transparent !important;
+  background-image:
+    linear-gradient(125deg, rgba(161, 140, 209, 0.20) 0%, rgba(251, 194, 235, 0.18) 52%, rgba(0, 87, 231, 0.08) 100%),
+    linear-gradient(to right, rgba(15, 23, 42, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(15, 23, 42, 0.045) 1px, transparent 1px);
+  background-size: 100% 100%, 36px 36px, 36px 36px;
+}
+
+/* 4. Vibrant gradient accent text (#0057e7 -> #a18cd1 -> #e88fd0) */
+.brand-gradient-text {
+  background: linear-gradient(95deg, #0057e7 0%, #8f6ed5 52%, #e88fd0 100%) !important;
+  -webkit-background-clip: text !important;
+  background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+}
+
+/* 5. Frosted glass header & cards */
+header {
+  background-color: rgba(255, 255, 255, 0.68) !important;
+  backdrop-filter: blur(18px) saturate(160%);
+  -webkit-backdrop-filter: blur(18px) saturate(160%);
+  border-bottom: 1px solid rgba(161, 140, 209, 0.32) !important;
+}
+
+#hero-stats > div,
+#about-values > div,
+#history-grid > div,
+#product-grid > article,
+#cases-grid > article {
+  background: var(--kj-glass-bg) !important;
+  backdrop-filter: blur(16px) saturate(145%);
+  -webkit-backdrop-filter: blur(16px) saturate(145%);
+  border: 1px solid var(--kj-glass-border) !important;
+  box-shadow:
+    0 10px 30px -16px rgba(161, 140, 209, 0.36),
+    inset 0 1px 0 rgba(255, 255, 255, 0.92);
+  transition: transform 0.28s ease, box-shadow 0.28s ease, border-color 0.28s ease;
+}
+
+#hero-stats > div:hover,
+#about-values > div:hover,
+#history-grid > div:hover,
+#product-grid > article:hover,
+#cases-grid > article:hover {
+  transform: translateY(-4px);
+  border-color: rgba(161, 140, 209, 0.72) !important;
+  box-shadow:
+    0 18px 38px -18px rgba(161, 140, 209, 0.55),
+    0 6px 16px -6px rgba(251, 194, 235, 0.48),
+    inset 0 1px 0 rgba(255, 255, 255, 1);
+}
+
+/* Soft tinted alternating sections */
+#history,
+#cases {
+  background:
+    linear-gradient(135deg, rgba(161, 140, 209, 0.14) 0%, rgba(251, 194, 235, 0.16) 55%, rgba(255, 255, 255, 0.55) 100%) !important;
+}
+
+/* Frosted glass inquiry form container */
+#inquiry .bg-slate-50.border {
+  background: rgba(255, 255, 255, 0.62) !important;
+  backdrop-filter: blur(16px) saturate(140%);
+  -webkit-backdrop-filter: blur(16px) saturate(140%);
+  border: 1px solid rgba(161, 140, 209, 0.42) !important;
+  box-shadow: 0 20px 44px -22px rgba(161, 140, 209, 0.42);
+}
+
+/* Gradient top divider on footer */
+footer {
+  border-top: 2px solid transparent !important;
+  background-image:
+    linear-gradient(#020617, #020617),
+    linear-gradient(90deg, rgba(0, 87, 231, 0.8), #a18cd1, #fbc2eb, rgba(0, 184, 107, 0.8));
+  background-origin: border-box;
+  background-clip: padding-box, border-box;
+}
+
+/* 6. Scroll-driven animations (native CSS view() timeline) */
+@keyframes kj-reveal-up {
+  from {
+    opacity: 0.08;
+    transform: translateY(28px) scale(0.975);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@supports (animation-timeline: view()) {
+  #about-values > div,
+  #history-grid > div,
+  #product-grid > article,
+  #cases-grid > article {
+    animation: kj-reveal-up linear both;
+    animation-timeline: view();
+    animation-range: entry 0% cover 28%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #about-values > div,
+  #history-grid > div,
+  #product-grid > article,
+  #cases-grid > article {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+/* === END KONJA_STYLE_ENHANCE_V1 === */
