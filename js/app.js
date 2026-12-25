@@ -142,7 +142,7 @@
     gridEl.innerHTML = items
       .map(
         (p) => `
-        <article class="bg-white border border-slate-200 rounded-2xl p-6 flex flex-col justify-between hover:shadow-md transition-shadow">
+        <article class="kj-spotlight bg-white border border-slate-200 rounded-2xl p-6 flex flex-col justify-between hover:shadow-md transition-shadow">
           <div>
             <div class="flex items-center justify-between gap-2 mb-3">
               <span class="text-xs font-bold px-2.5 py-1 rounded bg-slate-100 text-slate-700">${escapeHtml(p.model)}</span>
@@ -342,4 +342,71 @@
       })
       .join("");
   }
+
+
+  // KONJA global interaction layer: scroll ambience, reveal, card spotlight.
+  (function initKonjaInteractions() {
+    if (!document.body || document.body.dataset.kjInteractionsReady) return;
+    document.body.dataset.kjInteractionsReady = "1";
+
+    const progress = document.createElement("div");
+    progress.id = "kj-scroll-progress";
+    progress.setAttribute("aria-hidden", "true");
+    document.body.appendChild(progress);
+
+    const header = document.querySelector("header");
+    let ticking = false;
+    const updateScrollState = () => {
+      const maxScroll = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+      const ratio = Math.min(1, Math.max(0, window.scrollY / maxScroll));
+      document.documentElement.style.setProperty("--kj-scroll", ratio.toFixed(4));
+      document.documentElement.style.setProperty("--kj-progress", ratio.toFixed(4));
+      if (header) header.classList.toggle("kj-header-scrolled", window.scrollY > 12);
+      ticking = false;
+    };
+    const requestScrollUpdate = () => {
+      if (!ticking) {
+        ticking = true;
+        window.requestAnimationFrame(updateScrollState);
+      }
+    };
+    window.addEventListener("scroll", requestScrollUpdate, { passive: true });
+    window.addEventListener("resize", requestScrollUpdate, { passive: true });
+    updateScrollState();
+
+    const cards = document.querySelectorAll(
+      "#hero-stats > div, #about-values > div, #history-grid > div, #product-grid > article, #cases-grid > article"
+    );
+    cards.forEach((card) => card.classList.add("kj-spotlight"));
+
+    if (window.matchMedia && window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
+      document.addEventListener("pointermove", (event) => {
+        const card = event.target.closest && event.target.closest(".kj-spotlight");
+        if (!card) return;
+        const rect = card.getBoundingClientRect();
+        card.style.setProperty("--kj-pointer-x", `${event.clientX - rect.left}px`);
+        card.style.setProperty("--kj-pointer-y", `${event.clientY - rect.top}px`);
+      }, { passive: true });
+    }
+
+    const revealTargets = document.querySelectorAll(
+      "#about-values > div, #history-grid > div, #product-grid > article, #cases-grid > article, #inquiry form"
+    );
+    if ("IntersectionObserver" in window &&
+        !(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches)) {
+      const observer = new IntersectionObserver((entries, obs) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("kj-visible");
+            obs.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12, rootMargin: "0px 0px -36px 0px" });
+      revealTargets.forEach((el) => {
+        el.classList.add("kj-reveal");
+        observer.observe(el);
+      });
+    }
+  })();
+
 })();
