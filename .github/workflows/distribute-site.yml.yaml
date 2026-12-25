@@ -1,0 +1,53 @@
+name: Distribute konjabess.com Updates
+
+on:
+  schedule:
+    - cron: "0 2 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Dry run without calling external APIs"
+        required: false
+        default: "false"
+        type: choice
+        options:
+          - "false"
+          - "true"
+
+permissions:
+  contents: write
+
+jobs:
+  distribute:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run distributor
+        env:
+          SITE_URL: "https://www.konjabess.com"
+          SITEMAP_URL: "https://www.konjabess.com/sitemap.xml"
+          RSS_URL: ""
+          INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
+          WEBHOOK_URL: ${{ secrets.WEBHOOK_URL }}
+          MAX_URLS_PER_RUN: "500"
+          DRY_RUN: ${{ inputs.dry_run || 'false' }}
+        run: python scripts/distribute_konjabess.py
+
+      - name: Commit updated state
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state/published_entries.json
+          if git diff --staged --quiet; then
+            echo "No state changes to commit"
+          else
+            git commit -m "chore: update published URL state"
+            git push
+          fi
