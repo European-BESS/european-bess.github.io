@@ -7,7 +7,7 @@ window.KONJA_SHARED_LINKS = {
   en: {
     title: "Related Landing Pages",
     items: [
-      { label: "125kW / 261kWh Cabinet", href: "https://konjabess.com/125Kw-261kWh-cabinet-cabinet" },
+      { label: "125kW / 261kWh Cabinet", href: "https://konjabess.com/125Kw-261kWh-cabinet" },
       { label: "5.015MWh Container Page", href: "https://konjabess.com/5mwh-container" },
       { label: "PV + Storage Solutions", href: "https://konjabess.com/pv-storage" },
       { label: "KONJA POWER Main Site", href: "https://www.konjapower.com" }
