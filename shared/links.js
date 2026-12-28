@@ -1,7 +1,7 @@
 /**
  * KONJA POWER — Centralized Multi-Language Related Links Registry
  * Deploy path: /shared/links.js
- * Edit this single file to update footer related landing page links across ALL pages and ALL 37 languages.
+ * Edit this single file to update footer related landing page links across ALL pages and ALL 45 languages.
  */
 window.KONJA_SHARED_LINKS = {
   en: {
@@ -335,6 +335,78 @@ window.KONJA_SHARED_LINKS = {
       { label: "5,015MWh Kontti", href: "https://konjabess.com/5mwh-container/fi" },
       { label: "PV + Varastointiratkaisut", href: "https://konjabess.com/pv-storage/fi" },
       { label: "KONJA POWER Pääsivusto", href: "https://www.konjapower.com" }
+    ]
+  },
+  lb: {
+    title: "Verwandte Säiten",
+    items: [
+      { label: "125kW / 261kWh Batterieschaf", href: "https://konjabess.com/125Kw-261kWh-cabinet/lb" },
+      { label: "5,015MWh Container", href: "https://konjabess.com/5mwh-container/lb" },
+      { label: "PV + Späicherléisungen", href: "https://konjabess.com/pv-storage/lb" },
+      { label: "KONJA POWER Haaptsäit", href: "https://www.konjapower.com" }
+    ]
+  },
+  mt: {
+    title: "Paġni relatati",
+    items: [
+      { label: "Kabinett 125kW / 261kWh", href: "https://konjabess.com/125Kw-261kWh-cabinet/mt" },
+      { label: "Kontenitur 5.015MWh", href: "https://konjabess.com/5mwh-container/mt" },
+      { label: "Soluzzjonijiet PV + Ħażna", href: "https://konjabess.com/pv-storage/mt" },
+      { label: "Sit Uffiċjali KONJA POWER", href: "https://www.konjapower.com" }
+    ]
+  },
+  is: {
+    title: "Tengdar síður",
+    items: [
+      { label: "125kW / 261kWh Rafhlöðuskápur", href: "https://konjabess.com/125Kw-261kWh-cabinet/is" },
+      { label: "5,015MWh Gámur", href: "https://konjabess.com/5mwh-container/is" },
+      { label: "PV + Geymslulausnir", href: "https://konjabess.com/pv-storage/is" },
+      { label: "KONJA POWER Aðalsíða", href: "https://www.konjapower.com" }
+    ]
+  },
+  vi: {
+    title: "Trang liên quan",
+    items: [
+      { label: "Tủ pin 125kW / 261kWh", href: "https://konjabess.com/125Kw-261kWh-cabinet/vi" },
+      { label: "Container 5.015MWh", href: "https://konjabess.com/5mwh-container/vi" },
+      { label: "Giải pháp PV + Lưu trữ", href: "https://konjabess.com/pv-storage/vi" },
+      { label: "Trang chủ KONJA POWER", href: "https://www.konjapower.com" }
+    ]
+  },
+  id: {
+    title: "Halaman terkait",
+    items: [
+      { label: "Kabinet 125kW / 261kWh", href: "https://konjabess.com/125Kw-261kWh-cabinet/id" },
+      { label: "Kontainer 5,015MWh", href: "https://konjabess.com/5mwh-container/id" },
+      { label: "Solusi PV + Penyimpanan", href: "https://konjabess.com/pv-storage/id" },
+      { label: "Situs Utama KONJA POWER", href: "https://www.konjapower.com" }
+    ]
+  },
+  th: {
+    title: "หน้าที่เกี่ยวข้อง",
+    items: [
+      { label: "ตู้แบตเตอรี่ 125kW / 261kWh", href: "https://konjabess.com/125Kw-261kWh-cabinet/th" },
+      { label: "ตู้คอนเทนเนอร์ 5.015MWh", href: "https://konjabess.com/5mwh-container/th" },
+      { label: "โซลูชัน PV + ระบบกักเก็บพลังงาน", href: "https://konjabess.com/pv-storage/th" },
+      { label: "เว็บไซต์หลัก KONJA POWER", href: "https://www.konjapower.com" }
+    ]
+  },
+  ms: {
+    title: "Halaman berkaitan",
+    items: [
+      { label: "Kabinet 125kW / 261kWh", href: "https://konjabess.com/125Kw-261kWh-cabinet/ms" },
+      { label: "Kontena 5.015MWh", href: "https://konjabess.com/5mwh-container/ms" },
+      { label: "Penyelesaian PV + Storan", href: "https://konjabess.com/pv-storage/ms" },
+      { label: "Laman Utama KONJA POWER", href: "https://www.konjapower.com" }
+    ]
+  },
+  hi: {
+    title: "संबंधित पृष्ठ",
+    items: [
+      { label: "125kW / 261kWh कैबिनेट", href: "https://konjabess.com/125Kw-261kWh-cabinet/hi" },
+      { label: "5.015MWh कंटेनर", href: "https://konjabess.com/5mwh-container/hi" },
+      { label: "PV + स्टोरेज समाधान", href: "https://konjabess.com/pv-storage/hi" },
+      { label: "KONJA POWER मुख्य वेबसाइट", href: "https://www.konjapower.com" }
     ]
   }
 };

@@ -1,5 +1,5 @@
 /**
- * KONJA POWER (konjabess.com) - 37 Supported Languages Registry
+ * KONJA POWER (konjabess.com) - 45 Supported Languages Registry
  * Clean directory URLs (NO index.html). Synchronized with SEO_DATA & hreflang.
  */
 window.KONJA_DOMAIN = "https://konjabess.com";
@@ -41,7 +41,15 @@ window.KONJA_LANGUAGES = [
   { code: "fa", name: "Persian", native: "فارسی", flag: "🇮🇷", dir: "rtl" },
   { code: "ru", name: "Russian", native: "Русский", flag: "🇷🇺", dir: "ltr" },
   { code: "ga", name: "Irish", native: "Gaeilge", flag: "🇮🇪", dir: "ltr" },
-  { code: "fi", name: "Finnish", native: "Suomi", flag: "🇫🇮", dir: "ltr" }
+  { code: "fi", name: "Finnish", native: "Suomi", flag: "🇫🇮", dir: "ltr" },
+  { code: "lb", name: "Luxembourgish", native: "Lëtzebuergesch", flag: "🇱🇺", dir: "ltr" },
+  { code: "mt", name: "Maltese", native: "Malti", flag: "🇲🇹", dir: "ltr" },
+  { code: "is", name: "Icelandic", native: "Íslenska", flag: "🇮🇸", dir: "ltr" },
+  { code: "vi", name: "Vietnamese", native: "Tiếng Việt", flag: "🇻🇳", dir: "ltr" },
+  { code: "id", name: "Indonesian", native: "Bahasa Indonesia", flag: "🇮🇩", dir: "ltr" },
+  { code: "th", name: "Thai", native: "ไทย", flag: "🇹🇭", dir: "ltr" },
+  { code: "ms", name: "Malay", native: "Bahasa Melayu", flag: "🇲🇾", dir: "ltr" },
+  { code: "hi", name: "Hindi", native: "हिन्दी", flag: "🇮🇳", dir: "ltr" }
 ];
 
 window.SEO_DATA = {};
