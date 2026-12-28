@@ -1,7 +1,7 @@
 /**
- * KONJA POWER — Centralized Multi-Language Related Links Registry
+ * KONJA POWER — Centralized Multi-Language Related Links & Social Media Registry
  * Deploy path: /shared/links.js
- * Edit this single file to update footer related landing page links across ALL pages and ALL 45 languages.
+ * Edit this single file to update footer related landing page links and social media icons across ALL pages and ALL 45 languages.
  */
 window.KONJA_SHARED_LINKS = {
   en: {
@@ -410,3 +410,109 @@ window.KONJA_SHARED_LINKS = {
     ]
   }
 };
+
+/**
+ * KONJA POWER — Official Social Media Links (Open in New Tab)
+ */
+window.KONJA_SOCIAL_LINKS = [
+  {
+    name: "Facebook",
+    href: "https://www.facebook.com/KONJABESS",
+    ariaLabel: "Follow Konja Power on Facebook",
+    svg: '<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z"/></svg>'
+  },
+  {
+    name: "Instagram",
+    href: "https://www.instagram.com/konjapowerbess",
+    ariaLabel: "Follow Konja Power on Instagram",
+    svg: '<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2zm-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6zm9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25zM12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/></svg>'
+  },
+  {
+    name: "LinkedIn",
+    href: "https://www.linkedin.com/in/konjapower",
+    ariaLabel: "Connect with Konja Power on LinkedIn",
+    svg: '<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>'
+  },
+  {
+    name: "YouTube",
+    href: "https://www.youtube.com/@KONJAPOWER",
+    ariaLabel: "Subscribe to Konja Power on YouTube",
+    svg: '<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3.02 3.02 0 0 0-2.12-2.14C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.51A3.02 3.02 0 0 0 .5 6.2C0 8.08 0 12 0 12s0 3.92.5 5.8a3.02 3.02 0 0 0 2.12 2.14c1.88.51 9.38.51 9.38.51s7.5 0 9.38-.51a3.02 3.02 0 0 0 2.12-2.14C24 15.92 24 12 24 12s0-3.92-.5-5.8zM9.6 15.6V8.4l6.24 3.6-6.24 3.6z"/></svg>'
+  },
+  {
+    name: "X",
+    href: "https://x.com/konjapower",
+    ariaLabel: "Follow Konja Power on X",
+    svg: '<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>'
+  },
+  {
+    name: "TikTok",
+    href: "https://www.tiktok.com/@KONJAPOWER",
+    ariaLabel: "Follow Konja Power on TikTok",
+    svg: '<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>'
+  }
+];
+
+/**
+ * Render social media icons into a specified container element.
+ * All links open in a new tab with rel="noopener noreferrer".
+ */
+window.renderKonjaSocialLinks = function (container) {
+  if (!container || container.getAttribute("data-konja-social-rendered") === "true") {
+    return;
+  }
+
+  if (!document.getElementById("konja-social-styles")) {
+    var style = document.createElement("style");
+    style.id = "konja-social-styles";
+    style.textContent = [
+      ".konja-social-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:12px;margin:16px 0;padding:8px 0;}",
+      ".konja-social-link{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;color:inherit;background:rgba(128,128,128,0.14);border:1px solid rgba(128,128,128,0.25);text-decoration:none;transition:transform .2s ease,opacity .2s ease,background-color .2s ease;}",
+      ".konja-social-link:hover,.konja-social-link:focus-visible{transform:translateY(-2px);opacity:0.95;background:rgba(128,128,128,0.28);outline:none;}"
+    ].join("");
+    document.head.appendChild(style);
+  }
+
+  var nav = document.createElement("div");
+  nav.className = "konja-social-bar";
+  nav.setAttribute("role", "navigation");
+  nav.setAttribute("aria-label", "Konja Power Social Media Links");
+
+  window.KONJA_SOCIAL_LINKS.forEach(function (item) {
+    var a = document.createElement("a");
+    a.className = "konja-social-link";
+    a.href = item.href;
+    a.target = "_blank";
+    a.rel = "noopener noreferrer";
+    a.setAttribute("aria-label", item.ariaLabel);
+    a.setAttribute("title", item.name);
+    a.innerHTML = item.svg;
+    nav.appendChild(a);
+  });
+
+  container.appendChild(nav);
+  container.setAttribute("data-konja-social-rendered", "true");
+};
+
+// Automatically inject into #konja-social-links, .konja-social-links, or the page <footer>
+(function () {
+  function initKonjaSocial() {
+    var customContainers = document.querySelectorAll("#konja-social-links, .konja-social-links");
+    if (customContainers.length > 0) {
+      customContainers.forEach(function (el) {
+        window.renderKonjaSocialLinks(el);
+      });
+      return;
+    }
+    var footer = document.querySelector("footer");
+    if (footer && footer.getAttribute("data-konja-social-rendered") !== "true") {
+      window.renderKonjaSocialLinks(footer);
+    }
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", initKonjaSocial);
+  } else {
+    initKonjaSocial();
+  }
+})();
