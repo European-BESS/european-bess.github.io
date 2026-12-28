@@ -330,5 +330,147 @@
   <script src="/shared/links.js"></script>
   <script src="js/app.js"></script>
 
+<!-- KONJA_LANG_BANNER_START -->
+<script>
+(function () {
+  // 1. 放行所有常见搜索引擎、AI 抓取器、SEO 工具与社媒预览爬虫
+  var BOT_RE = /bot|crawl|spider|slurp|googlebot|adsbot|mediapartners|bingbot|bingpreview|yandex|baiduspider|duckduckbot|applebot|petalbot|semrushbot|ahrefsbot|mj12bot|dotbot|bytespider|gptbot|claudebot|perplexitybot|facebookexternalhit|facebot|meta-externalagent|linkedinbot|twitterbot|xbot|whatsapp|telegrambot|slackbot|discordbot|pinterest|tiktok/i;
+  if (BOT_RE.test(navigator.userAgent || "")) return;
+
+  function hasFlag(key) {
+    var re = new RegExp("(?:^|;\s*)" + key + "=1(?:;|$)");
+    if (re.test(document.cookie || "")) return true;
+    try { return !!localStorage.getItem(key); } catch (e) { return false; }
+  }
+  function setFlag(key) {
+    try { localStorage.setItem(key, "1"); } catch (e) {}
+    document.cookie = key + "=1; path=/; max-age=31536000; SameSite=Lax";
+  }
+
+  if (hasFlag("konja_lang_selected") || hasFlag("konja_lang_banner_dismissed")) return;
+
+  var targetLangs = ['de', 'fr', 'it', 'es', 'uk', 'pl', 'ro', 'nl', 'sv', 'cs', 'pt', 'el', 'hu', 'bg', 'sr', 'da', 'no', 'sk', 'hr', 'bs', 'lt', 'sq', 'sl', 'lv', 'mk', 'et', 'tr', 'kk', 'az', 'ka', 'hy', 'ar', 'fa', 'ru', 'ga', 'fi', 'lb', 'mt', 'is', 'vi', 'id', 'th', 'ms', 'hi'];
+  var langNames = {'de': 'Deutsch', 'fr': 'Français', 'it': 'Italiano', 'es': 'Español', 'uk': 'Українська', 'pl': 'Polski', 'ro': 'Română', 'nl': 'Nederlands', 'sv': 'Svenska', 'cs': 'Čeština', 'pt': 'Português', 'el': 'Ελληνικά', 'hu': 'Magyar', 'bg': 'Български', 'sr': 'Srpski', 'da': 'Dansk', 'no': 'Norsk', 'sk': 'Slovenčina', 'hr': 'Hrvatski', 'bs': 'Bosanski', 'lt': 'Lietuvių', 'sq': 'Shqip', 'sl': 'Slovenščina', 'lv': 'Latviešu', 'mk': 'Македонски', 'et': 'Eesti', 'tr': 'Türkçe', 'kk': 'Қазақша', 'az': 'Azərbaycan', 'ka': 'ქართული', 'hy': 'Հայերեն', 'ar': 'العربية', 'fa': 'فارسی', 'ru': 'Русский', 'ga': 'Gaeilge', 'fi': 'Suomi', 'lb': 'Lëtzebuergesch', 'mt': 'Malti', 'is': 'Íslenska', 'vi': 'Tiếng Việt', 'id': 'Bahasa Indonesia', 'th': 'ไทย', 'ms': 'Bahasa Melayu', 'hi': 'हिन्दी'};
+  var navLang = (navigator.language || navigator.userLanguage || "").toLowerCase();
+  var shortLang = navLang.split("-")[0];
+
+  var path = window.location.pathname || "/";
+  var parts = path.split("/").filter(Boolean);
+  var currentPrefix = parts.length > 0 ? parts[0].toLowerCase() : "";
+
+  if (!shortLang || shortLang === "en" || targetLangs.indexOf(shortLang) === -1 || currentPrefix === shortLang) {
+    return;
+  }
+
+  var basePath = path.replace(/\/index\.html$/i, "").replace(/\/$/, "");
+  var targetUrl = basePath + "/" + shortLang + "/" + window.location.search + window.location.hash;
+  var targetName = langNames[shortLang] || shortLang.toUpperCase();
+
+  function showBanner() {
+    if (document.getElementById("konja-lang-banner")) return;
+
+    var isMobile = window.innerWidth < 640;
+    // 使用 aside + data-nosnippet + rel="nofollow"，确保对搜索引擎摘要与权重传递完全透明
+    var bar = document.createElement("aside");
+    bar.id = "konja-lang-banner";
+    bar.setAttribute("data-nosnippet", "");
+    bar.setAttribute("role", "region");
+    bar.setAttribute("aria-label", "Language suggestion");
+    bar.style.cssText = [
+      "position:fixed",
+      "left:16px",
+      "right:" + (isMobile ? "78px" : "86px"),
+      "bottom:20px",
+      "z-index:2147483640",
+      "max-width:460px",
+      "margin:0 auto",
+      "padding:10px 14px",
+      "border-radius:12px",
+      "background:#0f172a",
+      "color:#f8fafc",
+      "border:1px solid rgba(255,255,255,0.20)",
+      "box-shadow:0 10px 28px rgba(0,0,0,0.38)",
+      "display:flex",
+      "flex-wrap:wrap",
+      "align-items:center",
+      "justify-content:space-between",
+      "gap:8px 12px",
+      "font-family:Inter,system-ui,-apple-system,sans-serif",
+      "font-size:13px",
+      "line-height:1.4"
+    ].join(";");
+
+    var text = document.createElement("span");
+    text.textContent = "Switch to " + targetName + " version?";
+
+    var actions = document.createElement("div");
+    actions.style.cssText = "display:flex;align-items:center;gap:8px;margin-left:auto;";
+
+    var switchBtn = document.createElement("a");
+    switchBtn.href = targetUrl;
+    switchBtn.setAttribute("rel", "nofollow");
+    switchBtn.textContent = "Switch";
+    switchBtn.style.cssText = [
+      "padding:5px 12px",
+      "border-radius:8px",
+      "background:#0057E7",
+      "color:#ffffff",
+      "font-weight:600",
+      "text-decoration:none",
+      "white-space:nowrap"
+    ].join(";");
+    switchBtn.addEventListener("click", function () {
+      setFlag("konja_lang_selected");
+    });
+
+    var closeBtn = document.createElement("button");
+    closeBtn.type = "button";
+    closeBtn.textContent = "Dismiss";
+    closeBtn.setAttribute("aria-label", "Dismiss language suggestion");
+    closeBtn.style.cssText = [
+      "padding:5px 10px",
+      "border-radius:8px",
+      "background:rgba(255,255,255,0.10)",
+      "color:#e2e8f0",
+      "border:1px solid rgba(255,255,255,0.22)",
+      "cursor:pointer",
+      "font-size:12px",
+      "white-space:nowrap"
+    ].join(";");
+    closeBtn.addEventListener("click", function () {
+      setFlag("konja_lang_banner_dismissed");
+      bar.remove();
+    });
+
+    actions.appendChild(switchBtn);
+    actions.appendChild(closeBtn);
+    bar.appendChild(text);
+    bar.appendChild(actions);
+    document.body.appendChild(bar);
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", showBanner);
+  } else {
+    showBanner();
+  }
+})();
+</script>
+<!-- KONJA_LANG_BANNER_END -->
+
+<!-- KONJA_LANG_PERSIST_START -->
+<script>
+(function () {
+  function markManualLang() {
+    try { localStorage.setItem("konja_lang_selected", "1"); } catch (e) {}
+    document.cookie = "konja_lang_selected=1; path=/; max-age=31536000; SameSite=Lax";
+  }
+  document.addEventListener("click", function (e) {
+    var target = e.target && e.target.closest ? e.target.closest("#lang-dropdown-menu a, #lang-dropdown-menu button, [data-lang], [data-lang-code]") : null;
+    if (target) markManualLang();
+  }, true);
+})();
+</script>
+<!-- KONJA_LANG_PERSIST_END -->
 </body>
 </html>
