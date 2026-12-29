@@ -8,8 +8,7 @@ window.KONJA_SHARED_LINKS = {
     title: "Related Landing Pages",
     items: [
       { label: "125kW / 261kWh Cabinet", href: "https://konjabess.com/125Kw-261kWh-cabinet" },
-      { label: "5.015MWh Container Page", href: "https://konjabess.com/5mwh-container" },
-      { label: "PV + Storage Solutions", href: "https://konjabess.com/pv-storage" },
+      { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction" },
       { label: "KONJA POWER Main Site", href: "https://www.konjapower.com" }
     ]
   },
@@ -17,8 +16,7 @@ window.KONJA_SHARED_LINKS = {
     title: "Weitere Produktseiten",
     items: [
       { label: "125kW / 261kWh Batterieschrank", href: "https://konjabess.com/125Kw-261kWh-cabinet/de" },
-      { label: "5,015MWh Container", href: "https://konjabess.com/5mwh-container/de" },
-      { label: "PV + Speicherlösungen", href: "https://konjabess.com/pv-storage/de" },
+      { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/de" },
       { label: "KONJA POWER Website", href: "https://www.konjapower.com" }
     ]
   },
@@ -26,8 +24,7 @@ window.KONJA_SHARED_LINKS = {
     title: "Pages associées",
     items: [
       { label: "Armoire 125kW / 261kWh", href: "https://konjabess.com/125Kw-261kWh-cabinet/fr" },
-      { label: "Conteneur 5,015MWh", href: "https://konjabess.com/5mwh-container/fr" },
-      { label: "Solutions PV + Stockage", href: "https://konjabess.com/pv-storage/fr" },
+      { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/fr" },
       { label: "Site officiel KONJA POWER", href: "https://www.konjapower.com" }
     ]
   },
@@ -35,8 +32,7 @@ window.KONJA_SHARED_LINKS = {
     title: "Pagine correlate",
     items: [
       { label: "Armadio 125kW / 261kWh", href: "https://konjabess.com/125Kw-261kWh-cabinet/it" },
-      { label: "Container 5,015MWh", href: "https://konjabess.com/5mwh-container/it" },
-      { label: "Soluzioni PV + Accumulo", href: "https://konjabess.com/pv-storage/it" },
+      { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/it" },
       { label: "Sito ufficiale KONJA POWER", href: "https://www.konjapower.com" }
     ]
   },
@@ -44,8 +40,7 @@ window.KONJA_SHARED_LINKS = {
     title: "Páginas relacionadas",
     items: [
       { label: "Armario 125kW / 261kWh", href: "https://konjabess.com/125Kw-261kWh-cabinet/es" },
-      { label: "Contenedor 5,015MWh", href: "https://konjabess.com/5mwh-container/es" },
-      { label: "Soluciones FV + Almacenamiento", href: "https://konjabess.com/pv-storage/es" },
+      { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/es" },
       { label: "Sitio web KONJA POWER", href: "https://www.konjapower.com" }
     ]
   },
@@ -53,8 +48,7 @@ window.KONJA_SHARED_LINKS = {
     title: "Пов'язані сторінки",
     items: [
       { label: "Шафа 125kW / 261kWh", href: "https://konjabess.com/125Kw-261kWh-cabinet/uk" },
-      { label: "Контейнер 5.015MWh", href: "https://konjabess.com/5mwh-container/uk" },
-      { label: "Рішення PV + BESS", href: "https://konjabess.com/pv-storage/uk" },
+      { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/uk" },
       { label: "Офіційний сайт KONJA POWER", href: "https://www.konjapower.com" }
     ]
   },
@@ -62,8 +56,7 @@ window.KONJA_SHARED_LINKS = {
     title: "Powiązane strony",
     items: [
       { label: "Szafa 125kW / 261kWh", href: "https://konjabess.com/125Kw-261kWh-cabinet/pl" },
-      { label: "Kontener 5,015MWh", href: "https://konjabess.com/5mwh-container/pl" },
-      { label: "Rozwiązania PV + BESS", href: "https://konjabess.com/pv-storage/pl" },
+      { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/pl" },
       { label: "Strona główna KONJA POWER", href: "https://www.konjapower.com" }
     ]
   },
@@ -71,8 +64,7 @@ window.KONJA_SHARED_LINKS = {
     title: "Pagini conexe",
     items: [
       { label: "Dulap 125kW / 261kWh", href: "https://konjabess.com/125Kw-261kWh-cabinet/ro" },
-      { label: "Container 5,015MWh", href: "https://konjabess.com/5mwh-container/ro" },
-      { label: "Soluții PV + Stocare", href: "https://konjabess.com/pv-storage/ro" },
+      { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/ro" },
       { label: "Site oficial KONJA POWER", href: "https://www.konjapower.com" }
     ]
   },
@@ -80,8 +72,7 @@ window.KONJA_SHARED_LINKS = {
     title: "Gerelateerde pagina's",
     items: [
       { label: "125kW / 261kWh Batterijkast", href: "https://konjabess.com/125Kw-261kWh-cabinet/nl" },
-      { label: "5,015MWh Container", href: "https://konjabess.com/5mwh-container/nl" },
-      { label: "PV + Opslagoplossingen", href: "https://konjabess.com/pv-storage/nl" },
+      { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/nl" },
       { label: "KONJA POWER Hoofdsite", href: "https://www.konjapower.com" }
     ]
   },
@@ -89,8 +80,7 @@ window.KONJA_SHARED_LINKS = {
     title: "Relaterade sidor",
     items: [
       { label: "125kW / 261kWh Batteriskåp", href: "https://konjabess.com/125Kw-261kWh-cabinet/sv" },
-      { label: "5,015MWh Container", href: "https://konjabess.com/5mwh-container/sv" },
-      { label: "PV + Lagringslösningar", href: "https://konjabess.com/pv-storage/sv" },
+      { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/sv" },
       { label: "KONJA POWER Huvudsida", href: "https://www.konjapower.com" }
     ]
   },
@@ -98,8 +88,7 @@ window.KONJA_SHARED_LINKS = {
     title: "Související stránky",
     items: [
       { label: "Bateriová skříň 125kW / 261kWh", href: "https://konjabess.com/125Kw-261kWh-cabinet/cs" },
-      { label: "Kontejner 5,015MWh", href: "https://konjabess.com/5mwh-container/cs" },
-      { label: "Řešení PV + Úložiště", href: "https://konjabess.com/pv-storage/cs" },
+      { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/cs" },
       { label: "Oficiální web KONJA POWER", href: "https://www.konjapower.com" }
     ]
   },
@@ -107,8 +96,7 @@ window.KONJA_SHARED_LINKS = {
     title: "Páginas relacionadas",
     items: [
       { label: "Armário 125kW / 261kWh", href: "https://konjabess.com/125Kw-261kWh-cabinet/pt" },
-      { label: "Contentor 5,015MWh", href: "https://konjabess.com/5mwh-container/pt" },
-      { label: "Soluções PV + Armazenamento", href: "https://konjabess.com/pv-storage/pt" },
+      { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/pt" },
       { label: "Site oficial KONJA POWER", href: "https://www.konjapower.com" }
     ]
   },
@@ -116,8 +104,7 @@ window.KONJA_SHARED_LINKS = {
     title: "Σχετικές σελίδες",
     items: [
       { label: "Καμπίνα 125kW / 261kWh", href: "https://konjabess.com/125Kw-261kWh-cabinet/el" },
-      { label: "Κοντέινερ 5,015MWh", href: "https://konjabess.com/5mwh-container/el" },
-      { label: "Λύσεις PV + Αποθήκευση", href: "https://konjabess.com/pv-storage/el" },
+      { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/el" },
       { label: "Κύρια ιστοσελίδα KONJA POWER", href: "https://www.konjapower.com" }
     ]
   },
@@ -125,8 +112,7 @@ window.KONJA_SHARED_LINKS = {
     title: "Kapcsolódó oldalak",
     items: [
       { label: "125kW / 261kWh Szekrény", href: "https://konjabess.com/125Kw-261kWh-cabinet/hu" },
-      { label: "5,015MWh Konténer", href: "https://konjabess.com/5mwh-container/hu" },
-      { label: "PV + Tárolási megoldások", href: "https://konjabess.com/pv-storage/hu" },
+      { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/hu" },
       { label: "KONJA POWER Főoldal", href: "https://www.konjapower.com" }
     ]
   },
@@ -134,8 +120,7 @@ window.KONJA_SHARED_LINKS = {
     title: "Свързани страници",
     items: [
       { label: "Шкаф 125kW / 261kWh", href: "https://konjabess.com/125Kw-261kWh-cabinet/bg" },
-      { label: "Контейнер 5,015MWh", href: "https://konjabess.com/5mwh-container/bg" },
-      { label: "Решения PV + Съхранение", href: "https://konjabess.com/pv-storage/bg" },
+      { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/bg" },
       { label: "Официален сайт KONJA POWER", href: "https://www.konjapower.com" }
     ]
   },
@@ -143,8 +128,7 @@ window.KONJA_SHARED_LINKS = {
     title: "Povezane stranice",
     items: [
       { label: "Orman 125kW / 261kWh", href: "https://konjabess.com/125Kw-261kWh-cabinet/sr" },
-      { label: "Kontejner 5,015MWh", href: "https://konjabess.com/5mwh-container/sr" },
-      { label: "PV + BESS Rešenja", href: "https://konjabess.com/pv-storage/sr" },
+      { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/sr" },
       { label: "Zvanični sajt KONJA POWER", href: "https://www.konjapower.com" }
     ]
   },
@@ -152,8 +136,7 @@ window.KONJA_SHARED_LINKS = {
     title: "Relaterede sider",
     items: [
       { label: "125kW / 261kWh Batteriskab", href: "https://konjabess.com/125Kw-261kWh-cabinet/da" },
-      { label: "5,015MWh Container", href: "https://konjabess.com/5mwh-container/da" },
-      { label: "PV + Lagringsløsninger", href: "https://konjabess.com/pv-storage/da" },
+      { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/da" },
       { label: "KONJA POWER Hjemmeside", href: "https://www.konjapower.com" }
     ]
   },
@@ -161,8 +144,7 @@ window.KONJA_SHARED_LINKS = {
     title: "Relaterte sider",
     items: [
       { label: "125kW / 261kWh Batteriskap", href: "https://konjabess.com/125Kw-261kWh-cabinet/no" },
-      { label: "5,015MWh Container", href: "https://konjabess.com/5mwh-container/no" },
-      { label: "PV + Lagringsløsninger", href: "https://konjabess.com/pv-storage/no" },
+      { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/no" },
       { label: "KONJA POWER Hovedside", href: "https://www.konjapower.com" }
     ]
   },
@@ -170,8 +152,7 @@ window.KONJA_SHARED_LINKS = {
     title: "Súvisiace stránky",
     items: [
       { label: "Skriňa 125kW / 261kWh", href: "https://konjabess.com/125Kw-261kWh-cabinet/sk" },
-      { label: "Kontajner 5,015MWh", href: "https://konjabess.com/5mwh-container/sk" },
-      { label: "Riešenia PV + Úložisko", href: "https://konjabess.com/pv-storage/sk" },
+      { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/sk" },
       { label: "Oficiálny web KONJA POWER", href: "https://www.konjapower.com" }
     ]
   },
@@ -179,8 +160,7 @@ window.KONJA_SHARED_LINKS = {
     title: "Povezane stranice",
     items: [
       { label: "Ormarić 125kW / 261kWh", href: "https://konjabess.com/125Kw-261kWh-cabinet/hr" },
-      { label: "Kontejner 5,015MWh", href: "https://konjabess.com/5mwh-container/hr" },
-      { label: "PV + Pohrana rješenja", href: "https://konjabess.com/pv-storage/hr" },
+      { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/hr" },
       { label: "KONJA POWER Službena stranica", href: "https://www.konjapower.com" }
     ]
   },
@@ -188,8 +168,7 @@ window.KONJA_SHARED_LINKS = {
     title: "Povezane stranice",
     items: [
       { label: "Ormar 125kW / 261kWh", href: "https://konjabess.com/125Kw-261kWh-cabinet/bs" },
-      { label: "Kontejner 5,015MWh", href: "https://konjabess.com/5mwh-container/bs" },
-      { label: "PV + Skladištenje rješenja", href: "https://konjabess.com/pv-storage/bs" },
+      { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/bs" },
       { label: "KONJA POWER Glavna stranica", href: "https://www.konjapower.com" }
     ]
   },
@@ -197,8 +176,7 @@ window.KONJA_SHARED_LINKS = {
     title: "Susiję puslapiai",
     items: [
       { label: "125kW / 261kWh Spinta", href: "https://konjabess.com/125Kw-261kWh-cabinet/lt" },
-      { label: "5,015MWh Konteineris", href: "https://konjabess.com/5mwh-container/lt" },
-      { label: "PV + Kaupimo sprendimai", href: "https://konjabess.com/pv-storage/lt" },
+      { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/lt" },
       { label: "KONJA POWER Pagrindinis puslapis", href: "https://www.konjapower.com" }
     ]
   },
@@ -206,8 +184,7 @@ window.KONJA_SHARED_LINKS = {
     title: "Faqet e lidhura",
     items: [
       { label: "Kabineti 125kW / 261kWh", href: "https://konjabess.com/125Kw-261kWh-cabinet/sq" },
-      { label: "Kontejneri 5.015MWh", href: "https://konjabess.com/5mwh-container/sq" },
-      { label: "Zgjidhje PV + Ruajtje", href: "https://konjabess.com/pv-storage/sq" },
+      { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/sq" },
       { label: "Faqja kryesore KONJA POWER", href: "https://www.konjapower.com" }
     ]
   },
@@ -215,8 +192,7 @@ window.KONJA_SHARED_LINKS = {
     title: "Povezane strani",
     items: [
       { label: "Omara 125kW / 261kWh", href: "https://konjabess.com/125Kw-261kWh-cabinet/sl" },
-      { label: "Kontejner 5,015MWh", href: "https://konjabess.com/5mwh-container/sl" },
-      { label: "Rešitve PV + Hranjenje", href: "https://konjabess.com/pv-storage/sl" },
+      { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/sl" },
       { label: "Uradna stran KONJA POWER", href: "https://www.konjapower.com" }
     ]
   },
@@ -224,8 +200,7 @@ window.KONJA_SHARED_LINKS = {
     title: "Saistītās lapas",
     items: [
       { label: "125kW / 261kWh Skapis", href: "https://konjabess.com/125Kw-261kWh-cabinet/lv" },
-      { label: "5,015MWh Konteiners", href: "https://konjabess.com/5mwh-container/lv" },
-      { label: "PV + Uzkrāšanas risinājumi", href: "https://konjabess.com/pv-storage/lv" },
+      { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/lv" },
       { label: "KONJA POWER Galvenā lapa", href: "https://www.konjapower.com" }
     ]
   },
@@ -233,8 +208,7 @@ window.KONJA_SHARED_LINKS = {
     title: "Поврзани страници",
     items: [
       { label: "Кабинет 125kW / 261kWh", href: "https://konjabess.com/125Kw-261kWh-cabinet/mk" },
-      { label: "Контејнер 5,015MWh", href: "https://konjabess.com/5mwh-container/mk" },
-      { label: "PV + Складирање решенија", href: "https://konjabess.com/pv-storage/mk" },
+      { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/mk" },
       { label: "Официјална страница KONJA POWER", href: "https://www.konjapower.com" }
     ]
   },
@@ -242,8 +216,7 @@ window.KONJA_SHARED_LINKS = {
     title: "Seotud lehed",
     items: [
       { label: "125kW / 261kWh Akukapp", href: "https://konjabess.com/125Kw-261kWh-cabinet/et" },
-      { label: "5,015MWh Konteiner", href: "https://konjabess.com/5mwh-container/et" },
-      { label: "PV + Salvestuslahendused", href: "https://konjabess.com/pv-storage/et" },
+      { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/et" },
       { label: "KONJA POWER Pealeht", href: "https://www.konjapower.com" }
     ]
   },
@@ -251,8 +224,7 @@ window.KONJA_SHARED_LINKS = {
     title: "İlgili Sayfalar",
     items: [
       { label: "125kW / 261kWh Kabin", href: "https://konjabess.com/125Kw-261kWh-cabinet/tr" },
-      { label: "5.015MWh Konteyner", href: "https://konjabess.com/5mwh-container/tr" },
-      { label: "PV + Depolama Çözümleri", href: "https://konjabess.com/pv-storage/tr" },
+      { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/tr" },
       { label: "KONJA POWER Ana Sayfa", href: "https://www.konjapower.com" }
     ]
   },
@@ -260,8 +232,7 @@ window.KONJA_SHARED_LINKS = {
     title: "Қатысты беттер",
     items: [
       { label: "125kW / 261kWh Шкаф", href: "https://konjabess.com/125Kw-261kWh-cabinet/kk" },
-      { label: "5.015MWh Контейнер", href: "https://konjabess.com/5mwh-container/kk" },
-      { label: "PV + Жинақтау шешімдері", href: "https://konjabess.com/pv-storage/kk" },
+      { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/kk" },
       { label: "KONJA POWER Ресми сайты", href: "https://www.konjapower.com" }
     ]
   },
@@ -269,8 +240,7 @@ window.KONJA_SHARED_LINKS = {
     title: "Əlaqəli səhifələr",
     items: [
       { label: "125kW / 261kWh Şkaf", href: "https://konjabess.com/125Kw-261kWh-cabinet/az" },
-      { label: "5.015MWh Konteyner", href: "https://konjabess.com/5mwh-container/az" },
-      { label: "PV + Saxlama həlləri", href: "https://konjabess.com/pv-storage/az" },
+      { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/az" },
       { label: "KONJA POWER Rəsmi saytı", href: "https://www.konjapower.com" }
     ]
   },
@@ -278,8 +248,7 @@ window.KONJA_SHARED_LINKS = {
     title: "დაკავშირებული გვერდები",
     items: [
       { label: "125kW / 261kWh კაბინეტი", href: "https://konjabess.com/125Kw-261kWh-cabinet/ka" },
-      { label: "5.015MWh კონტეინერი", href: "https://konjabess.com/5mwh-container/ka" },
-      { label: "PV + შენახვის გადაწყვეტები", href: "https://konjabess.com/pv-storage/ka" },
+      { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/ka" },
       { label: "KONJA POWER ოფიციალური საიტი", href: "https://www.konjapower.com" }
     ]
   },
@@ -287,8 +256,7 @@ window.KONJA_SHARED_LINKS = {
     title: "Հարակից էջեր",
     items: [
       { label: "125kW / 261kWh Պահարան", href: "https://konjabess.com/125Kw-261kWh-cabinet/hy" },
-      { label: "5.015MWh Կոնտեյներ", href: "https://konjabess.com/5mwh-container/hy" },
-      { label: "PV + Պահպանման լուծումներ", href: "https://konjabess.com/pv-storage/hy" },
+      { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/hy" },
       { label: "KONJA POWER Պաշտոնական կայք", href: "https://www.konjapower.com" }
     ]
   },
@@ -296,8 +264,7 @@ window.KONJA_SHARED_LINKS = {
     title: "صفحات ذات صلة",
     items: [
       { label: "خزانة 125kW / 261kWh", href: "https://konjabess.com/125Kw-261kWh-cabinet/ar" },
-      { label: "حاوية 5.015MWh", href: "https://konjabess.com/5mwh-container/ar" },
-      { label: "حلول الطاقة الشمسية والتخزين", href: "https://konjabess.com/pv-storage/ar" },
+      { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/ar" },
       { label: "الموقع الرسمي KONJA POWER", href: "https://www.konjapower.com" }
     ]
   },
@@ -305,8 +272,7 @@ window.KONJA_SHARED_LINKS = {
     title: "صفحات مرتبط",
     items: [
       { label: "کابینت 125kW / 261kWh", href: "https://konjabess.com/125Kw-261kWh-cabinet/fa" },
-      { label: "کانتینر 5.015MWh", href: "https://konjabess.com/5mwh-container/fa" },
-      { label: "راهکارهای خورشیدی و ذخیره‌سازی", href: "https://konjabess.com/pv-storage/fa" },
+      { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/fa" },
       { label: "وب‌سایت رسمی KONJA POWER", href: "https://www.konjapower.com" }
     ]
   },
@@ -314,8 +280,7 @@ window.KONJA_SHARED_LINKS = {
     title: "Связанные страницы",
     items: [
       { label: "Шкаф 125kW / 261kWh", href: "https://konjabess.com/125Kw-261kWh-cabinet/ru" },
-      { label: "Контейнер 5.015MWh", href: "https://konjabess.com/5mwh-container/ru" },
-      { label: "Решения PV + Накопление", href: "https://konjabess.com/pv-storage/ru" },
+      { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/ru" },
       { label: "Официальный сайт KONJA POWER", href: "https://www.konjapower.com" }
     ]
   },
@@ -323,8 +288,7 @@ window.KONJA_SHARED_LINKS = {
     title: "Leathanaigh ghaolmhara",
     items: [
       { label: "Comh-aireachta 125kW / 261kWh", href: "https://konjabess.com/125Kw-261kWh-cabinet/ga" },
-      { label: "Coimeádán 5.015MWh", href: "https://konjabess.com/5mwh-container/ga" },
-      { label: "Réitigh PV + Stóráil", href: "https://konjabess.com/pv-storage/ga" },
+      { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/ga" },
       { label: "Príomhshuíomh KONJA POWER", href: "https://www.konjapower.com" }
     ]
   },
@@ -332,8 +296,7 @@ window.KONJA_SHARED_LINKS = {
     title: "Liittyvät sivut",
     items: [
       { label: "125kW / 261kWh Akkukaappi", href: "https://konjabess.com/125Kw-261kWh-cabinet/fi" },
-      { label: "5,015MWh Kontti", href: "https://konjabess.com/5mwh-container/fi" },
-      { label: "PV + Varastointiratkaisut", href: "https://konjabess.com/pv-storage/fi" },
+      { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/fi" },
       { label: "KONJA POWER Pääsivusto", href: "https://www.konjapower.com" }
     ]
   },
@@ -341,8 +304,7 @@ window.KONJA_SHARED_LINKS = {
     title: "Verwandte Säiten",
     items: [
       { label: "125kW / 261kWh Batterieschaf", href: "https://konjabess.com/125Kw-261kWh-cabinet/lb" },
-      { label: "5,015MWh Container", href: "https://konjabess.com/5mwh-container/lb" },
-      { label: "PV + Späicherléisungen", href: "https://konjabess.com/pv-storage/lb" },
+      { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/lb" },
       { label: "KONJA POWER Haaptsäit", href: "https://www.konjapower.com" }
     ]
   },
@@ -350,8 +312,7 @@ window.KONJA_SHARED_LINKS = {
     title: "Paġni relatati",
     items: [
       { label: "Kabinett 125kW / 261kWh", href: "https://konjabess.com/125Kw-261kWh-cabinet/mt" },
-      { label: "Kontenitur 5.015MWh", href: "https://konjabess.com/5mwh-container/mt" },
-      { label: "Soluzzjonijiet PV + Ħażna", href: "https://konjabess.com/pv-storage/mt" },
+      { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/mt" },
       { label: "Sit Uffiċjali KONJA POWER", href: "https://www.konjapower.com" }
     ]
   },
@@ -359,8 +320,7 @@ window.KONJA_SHARED_LINKS = {
     title: "Tengdar síður",
     items: [
       { label: "125kW / 261kWh Rafhlöðuskápur", href: "https://konjabess.com/125Kw-261kWh-cabinet/is" },
-      { label: "5,015MWh Gámur", href: "https://konjabess.com/5mwh-container/is" },
-      { label: "PV + Geymslulausnir", href: "https://konjabess.com/pv-storage/is" },
+      { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/is" },
       { label: "KONJA POWER Aðalsíða", href: "https://www.konjapower.com" }
     ]
   },
@@ -368,8 +328,7 @@ window.KONJA_SHARED_LINKS = {
     title: "Trang liên quan",
     items: [
       { label: "Tủ pin 125kW / 261kWh", href: "https://konjabess.com/125Kw-261kWh-cabinet/vi" },
-      { label: "Container 5.015MWh", href: "https://konjabess.com/5mwh-container/vi" },
-      { label: "Giải pháp PV + Lưu trữ", href: "https://konjabess.com/pv-storage/vi" },
+      { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/vi" },
       { label: "Trang chủ KONJA POWER", href: "https://www.konjapower.com" }
     ]
   },
@@ -377,8 +336,7 @@ window.KONJA_SHARED_LINKS = {
     title: "Halaman terkait",
     items: [
       { label: "Kabinet 125kW / 261kWh", href: "https://konjabess.com/125Kw-261kWh-cabinet/id" },
-      { label: "Kontainer 5,015MWh", href: "https://konjabess.com/5mwh-container/id" },
-      { label: "Solusi PV + Penyimpanan", href: "https://konjabess.com/pv-storage/id" },
+      { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/id" },
       { label: "Situs Utama KONJA POWER", href: "https://www.konjapower.com" }
     ]
   },
@@ -386,8 +344,7 @@ window.KONJA_SHARED_LINKS = {
     title: "หน้าที่เกี่ยวข้อง",
     items: [
       { label: "ตู้แบตเตอรี่ 125kW / 261kWh", href: "https://konjabess.com/125Kw-261kWh-cabinet/th" },
-      { label: "ตู้คอนเทนเนอร์ 5.015MWh", href: "https://konjabess.com/5mwh-container/th" },
-      { label: "โซลูชัน PV + ระบบกักเก็บพลังงาน", href: "https://konjabess.com/pv-storage/th" },
+      { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/th" },
       { label: "เว็บไซต์หลัก KONJA POWER", href: "https://www.konjapower.com" }
     ]
   },
@@ -395,8 +352,7 @@ window.KONJA_SHARED_LINKS = {
     title: "Halaman berkaitan",
     items: [
       { label: "Kabinet 125kW / 261kWh", href: "https://konjabess.com/125Kw-261kWh-cabinet/ms" },
-      { label: "Kontena 5.015MWh", href: "https://konjabess.com/5mwh-container/ms" },
-      { label: "Penyelesaian PV + Storan", href: "https://konjabess.com/pv-storage/ms" },
+      { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/ms" },
       { label: "Laman Utama KONJA POWER", href: "https://www.konjapower.com" }
     ]
   },
@@ -404,8 +360,7 @@ window.KONJA_SHARED_LINKS = {
     title: "संबंधित पृष्ठ",
     items: [
       { label: "125kW / 261kWh कैबिनेट", href: "https://konjabess.com/125Kw-261kWh-cabinet/hi" },
-      { label: "5.015MWh कंटेनर", href: "https://konjabess.com/5mwh-container/hi" },
-      { label: "PV + स्टोरेज समाधान", href: "https://konjabess.com/pv-storage/hi" },
+      { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/hi" },
       { label: "KONJA POWER मुख्य वेबसाइट", href: "https://www.konjapower.com" }
     ]
   }
@@ -569,28 +524,35 @@ window.renderKonjaSocialLinks = function (container) {
     if (!text) return false;
     var hasKnownLabels =
       text.indexOf("125kW / 261kWh") !== -1 ||
-      text.indexOf("5.015MWh") !== -1 ||
-      text.indexOf("PV + Storage") !== -1 ||
+      text.indexOf("Structure & Layout") !== -1 ||
+      text.indexOf("125kW-261kWh-Struction") !== -1 ||
       text.indexOf("KONJA POWER Main Site") !== -1;
     var linkCount = el.querySelectorAll("a").length;
     return hasKnownLabels && linkCount >= 2;
   }
 
   function dedupeRelatedBlocks(canonicalWrap) {
-    var footer = document.querySelector("footer");
-    if (!footer) return;
+    // 1. Remove external legacy <section id="konja-shared-links-section"> placed outside <footer>
+    var legacySections = Array.prototype.slice.call(
+      document.querySelectorAll("#konja-shared-links-section")
+    );
+    legacySections.forEach(function (sec) {
+      if (canonicalWrap && (sec === canonicalWrap || sec.contains(canonicalWrap))) return;
+      sec.remove();
+    });
 
-    // 1. Remove duplicate .konja-related-wrap first
-    var wraps = Array.prototype.slice.call(footer.querySelectorAll(".konja-related-wrap"));
+    // 2. Remove duplicate .konja-related-wrap anywhere in document
+    var wraps = Array.prototype.slice.call(document.querySelectorAll(".konja-related-wrap"));
     wraps.forEach(function (w) {
       if (w !== canonicalWrap) {
         w.remove();
       }
     });
 
-    // 2. Remove any other legacy/duplicate Related Landing Pages containers inside footer
+    // 3. Remove any other legacy/duplicate Related Landing Pages containers in footer or body
+    var root = document.body || document;
     var candidates = Array.prototype.slice.call(
-      footer.querySelectorAll("div, section, nav, ul")
+      root.querySelectorAll("footer div, footer section, footer nav, footer ul, body > section")
     );
     candidates.forEach(function (el) {
       if (!el || !el.parentNode) return;
@@ -598,7 +560,6 @@ window.renderKonjaSocialLinks = function (container) {
       if (el.classList && el.classList.contains("konja-social-bar")) return;
       if (el.closest && el.closest(".konja-social-bar")) return;
       if (isSameRelatedBlock(el, canonicalWrap)) {
-        // Avoid removing the outer footer wrapper itself
         if (el.tagName !== "FOOTER" && !el.querySelector("footer")) {
           el.remove();
         }
