@@ -560,23 +560,42 @@ window.renderKonjaSocialLinks = function (container) {
   container.setAttribute("data-konja-social-rendered", "true");
 };
 
-// Automatically inject: 1) Related Landing Pages ON TOP, 2) Social Media Icons AT THE VERY BOTTOM
+// Automatically inject ONCE: 1) Related Landing Pages ON TOP, 2) Social Media Icons AT THE VERY BOTTOM
+// Includes global deduplication so duplicate links/social bars are never rendered even if the script is loaded twice.
 (function () {
   function initKonjaFooter() {
     var relatedEl = document.querySelector("#shared-links-container, #konja-related-links");
     var socialEl = document.querySelector("#konja-social-links, .konja-social-links, #shared-social-container");
     var footer = document.querySelector("footer");
 
-    if (relatedEl) {
-      window.renderKonjaRelatedLinks(relatedEl);
-    } else if (footer) {
-      window.renderKonjaRelatedLinks(footer);
+    // 1. Render Related Landing Pages ONLY ONCE
+    if (!document.querySelector(".konja-related-wrap")) {
+      if (relatedEl) {
+        window.renderKonjaRelatedLinks(relatedEl);
+      } else if (footer) {
+        window.renderKonjaRelatedLinks(footer);
+      }
     }
 
-    if (socialEl) {
-      window.renderKonjaSocialLinks(socialEl);
-    } else if (footer) {
-      window.renderKonjaSocialLinks(footer);
+    // 2. Clean up any duplicate .konja-related-wrap nodes if present
+    var wraps = document.querySelectorAll(".konja-related-wrap");
+    for (var i = 1; i < wraps.length; i++) {
+      wraps[i].remove();
+    }
+
+    // 3. Render compact Social Media Icons AT THE VERY BOTTOM ONLY ONCE
+    if (!document.querySelector(".konja-social-bar")) {
+      if (socialEl) {
+        window.renderKonjaSocialLinks(socialEl);
+      } else if (footer) {
+        window.renderKonjaSocialLinks(footer);
+      }
+    }
+
+    // 4. Clean up any duplicate .konja-social-bar nodes if present
+    var bars = document.querySelectorAll(".konja-social-bar");
+    for (var j = 1; j < bars.length; j++) {
+      bars[j].remove();
     }
   }
 
