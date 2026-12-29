@@ -454,25 +454,90 @@ window.KONJA_SOCIAL_LINKS = [
 ];
 
 /**
- * Render social media icons into a specified container element.
+ * Detect current page language from <html lang="..."> or URL path segment.
+ * Falls back to "en".
+ */
+function detectKonjaLang() {
+  var htmlLang = (document.documentElement.getAttribute("lang") || "").toLowerCase().split("-")[0];
+  if (htmlLang && window.KONJA_SHARED_LINKS && window.KONJA_SHARED_LINKS[htmlLang]) {
+    return htmlLang;
+  }
+  var segs = (window.location.pathname || "").toLowerCase().split("/").filter(Boolean);
+  for (var i = segs.length - 1; i >= 0; i--) {
+    if (window.KONJA_SHARED_LINKS && window.KONJA_SHARED_LINKS[segs[i]]) {
+      return segs[i];
+    }
+  }
+  return "en";
+}
+
+/**
+ * Inject compact CSS for both Related Landing Pages and Social Media Icons.
+ */
+function injectKonjaFooterStyles() {
+  if (document.getElementById("konja-shared-footer-styles")) {
+    return;
+  }
+  var style = document.createElement("style");
+  style.id = "konja-shared-footer-styles";
+  style.textContent = [
+    ".konja-related-wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px;margin:0;padding:8px 0 4px;}",
+    ".konja-related-title{font-size:12px;color:#94a3b8;margin-right:4px;}",
+    ".konja-related-link{display:inline-flex;align-items:center;padding:4px 10px;border-radius:6px;font-size:12px;color:#e2e8f0 !important;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.14);text-decoration:none;transition:background-color .2s ease,border-color .2s ease,color .2s ease;}",
+    ".konja-related-link:hover{color:#ffffff !important;background:rgba(44,216,213,0.16);border-color:rgba(44,216,213,0.45);}",
+    ".konja-social-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px;margin:0;padding:2px 0 0;}",
+    ".konja-social-link{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;color:#F8FAFC !important;background:rgba(255,255,255,0.10);border:1px solid rgba(255,255,255,0.28);text-decoration:none;transition:transform .2s ease,background-color .2s ease,border-color .2s ease;}",
+    ".konja-social-link svg{width:15px;height:15px;fill:currentColor;display:block;}",
+    ".konja-social-link:hover,.konja-social-link:focus-visible{color:#FFFFFF !important;background:rgba(255,255,255,0.24);border-color:rgba(255,255,255,0.60);transform:translateY(-1px);outline:none;}",
+    "footer.site-footer{padding-bottom:14px !important;}"
+  ].join("");
+  document.head.appendChild(style);
+}
+
+/**
+ * Render multi-language Related Landing Pages links into a specified container element.
+ */
+window.renderKonjaRelatedLinks = function (container) {
+  if (!container || container.getAttribute("data-konja-related-rendered") === "true") {
+    return;
+  }
+  injectKonjaFooterStyles();
+
+  var lang = detectKonjaLang();
+  var data = (window.KONJA_SHARED_LINKS && window.KONJA_SHARED_LINKS[lang]) || window.KONJA_SHARED_LINKS.en;
+  var wrap = document.createElement("div");
+  wrap.className = "konja-related-wrap";
+  wrap.setAttribute("role", "navigation");
+  wrap.setAttribute("aria-label", data.title);
+
+  var title = document.createElement("span");
+  title.className = "konja-related-title";
+  title.textContent = data.title;
+  wrap.appendChild(title);
+
+  data.items.forEach(function (item) {
+    var a = document.createElement("a");
+    a.className = "konja-related-link";
+    a.href = item.href;
+    a.target = "_blank";
+    a.rel = "noopener noreferrer";
+    a.textContent = item.label;
+    wrap.appendChild(a);
+  });
+
+  container.appendChild(wrap);
+  container.setAttribute("data-konja-related-rendered", "true");
+};
+
+/**
+ * Render compact social media icons into a specified container element.
  * All links open in a new tab with rel="noopener noreferrer".
  */
 window.renderKonjaSocialLinks = function (container) {
   if (!container || container.getAttribute("data-konja-social-rendered") === "true") {
     return;
   }
-
-  if (!document.getElementById("konja-social-styles")) {
-    var style = document.createElement("style");
-    style.id = "konja-social-styles";
-    style.textContent = [
-      ".konja-social-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px;margin:0;padding:4px 0;}",
-      ".konja-social-link{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:50%;color:#F8FAFC !important;background:rgba(255,255,255,0.12);border:1px solid rgba(255,255,255,0.32);text-decoration:none;transition:transform .2s ease,background-color .2s ease,border-color .2s ease;}",
-      ".konja-social-link svg{width:18px;height:18px;fill:currentColor;display:block;}",
-      ".konja-social-link:hover,.konja-social-link:focus-visible{color:#FFFFFF !important;background:rgba(255,255,255,0.24);border-color:rgba(255,255,255,0.60);transform:translateY(-1px);outline:none;}"
-    ].join("");
-    document.head.appendChild(style);
-  }
+  injectKonjaFooterStyles();
 
   var nav = document.createElement("div");
   nav.className = "konja-social-bar";
@@ -495,25 +560,29 @@ window.renderKonjaSocialLinks = function (container) {
   container.setAttribute("data-konja-social-rendered", "true");
 };
 
-// Automatically inject into #konja-social-links, .konja-social-links, or the page <footer>
+// Automatically inject: 1) Related Landing Pages ON TOP, 2) Social Media Icons AT THE VERY BOTTOM
 (function () {
-  function initKonjaSocial() {
-    var customContainers = document.querySelectorAll("#konja-social-links, .konja-social-links");
-    if (customContainers.length > 0) {
-      customContainers.forEach(function (el) {
-        window.renderKonjaSocialLinks(el);
-      });
-      return;
-    }
+  function initKonjaFooter() {
+    var relatedEl = document.querySelector("#shared-links-container, #konja-related-links");
+    var socialEl = document.querySelector("#konja-social-links, .konja-social-links, #shared-social-container");
     var footer = document.querySelector("footer");
-    if (footer && footer.getAttribute("data-konja-social-rendered") !== "true") {
+
+    if (relatedEl) {
+      window.renderKonjaRelatedLinks(relatedEl);
+    } else if (footer) {
+      window.renderKonjaRelatedLinks(footer);
+    }
+
+    if (socialEl) {
+      window.renderKonjaSocialLinks(socialEl);
+    } else if (footer) {
       window.renderKonjaSocialLinks(footer);
     }
   }
 
   if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", initKonjaSocial);
+    document.addEventListener("DOMContentLoaded", initKonjaFooter);
   } else {
-    initKonjaSocial();
+    initKonjaFooter();
   }
 })();
