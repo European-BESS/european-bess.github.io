@@ -7,6 +7,7 @@ window.KONJA_SHARED_LINKS = {
   en: {
     title: "Related Landing Pages",
     items: [
+      { label: "KONJA BESS Home", href: "https://konjabess.com" },
       { label: "125kW / 261kWh Cabinet", href: "https://konjabess.com/125Kw-261kWh-cabinet" },
       { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction" },
       { label: "KONJA POWER Main Site", href: "https://www.konjapower.com" }
@@ -15,6 +16,7 @@ window.KONJA_SHARED_LINKS = {
   de: {
     title: "Weitere Produktseiten",
     items: [
+      { label: "KONJA BESS Home", href: "https://konjabess.com" },
       { label: "125kW / 261kWh Batterieschrank", href: "https://konjabess.com/125Kw-261kWh-cabinet/de" },
       { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/de" },
       { label: "KONJA POWER Website", href: "https://www.konjapower.com" }
@@ -23,6 +25,7 @@ window.KONJA_SHARED_LINKS = {
   fr: {
     title: "Pages associées",
     items: [
+      { label: "KONJA BESS Home", href: "https://konjabess.com" },
       { label: "Armoire 125kW / 261kWh", href: "https://konjabess.com/125Kw-261kWh-cabinet/fr" },
       { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/fr" },
       { label: "Site officiel KONJA POWER", href: "https://www.konjapower.com" }
@@ -31,6 +34,7 @@ window.KONJA_SHARED_LINKS = {
   it: {
     title: "Pagine correlate",
     items: [
+      { label: "KONJA BESS Home", href: "https://konjabess.com" },
       { label: "Armadio 125kW / 261kWh", href: "https://konjabess.com/125Kw-261kWh-cabinet/it" },
       { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/it" },
       { label: "Sito ufficiale KONJA POWER", href: "https://www.konjapower.com" }
@@ -39,6 +43,7 @@ window.KONJA_SHARED_LINKS = {
   es: {
     title: "Páginas relacionadas",
     items: [
+      { label: "KONJA BESS Home", href: "https://konjabess.com" },
       { label: "Armario 125kW / 261kWh", href: "https://konjabess.com/125Kw-261kWh-cabinet/es" },
       { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/es" },
       { label: "Sitio web KONJA POWER", href: "https://www.konjapower.com" }
@@ -47,6 +52,7 @@ window.KONJA_SHARED_LINKS = {
   uk: {
     title: "Пов'язані сторінки",
     items: [
+      { label: "KONJA BESS Home", href: "https://konjabess.com" },
       { label: "Шафа 125kW / 261kWh", href: "https://konjabess.com/125Kw-261kWh-cabinet/uk" },
       { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/uk" },
       { label: "Офіційний сайт KONJA POWER", href: "https://www.konjapower.com" }
@@ -55,6 +61,7 @@ window.KONJA_SHARED_LINKS = {
   pl: {
     title: "Powiązane strony",
     items: [
+      { label: "KONJA BESS Home", href: "https://konjabess.com" },
       { label: "Szafa 125kW / 261kWh", href: "https://konjabess.com/125Kw-261kWh-cabinet/pl" },
       { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/pl" },
       { label: "Strona główna KONJA POWER", href: "https://www.konjapower.com" }
@@ -63,6 +70,7 @@ window.KONJA_SHARED_LINKS = {
   ro: {
     title: "Pagini conexe",
     items: [
+      { label: "KONJA BESS Home", href: "https://konjabess.com" },
       { label: "Dulap 125kW / 261kWh", href: "https://konjabess.com/125Kw-261kWh-cabinet/ro" },
       { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/ro" },
       { label: "Site oficial KONJA POWER", href: "https://www.konjapower.com" }
@@ -71,6 +79,7 @@ window.KONJA_SHARED_LINKS = {
   nl: {
     title: "Gerelateerde pagina's",
     items: [
+      { label: "KONJA BESS Home", href: "https://konjabess.com" },
       { label: "125kW / 261kWh Batterijkast", href: "https://konjabess.com/125Kw-261kWh-cabinet/nl" },
       { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/nl" },
       { label: "KONJA POWER Hoofdsite", href: "https://www.konjapower.com" }
@@ -79,6 +88,7 @@ window.KONJA_SHARED_LINKS = {
   sv: {
     title: "Relaterade sidor",
     items: [
+      { label: "KONJA BESS Home", href: "https://konjabess.com" },
       { label: "125kW / 261kWh Batteriskåp", href: "https://konjabess.com/125Kw-261kWh-cabinet/sv" },
       { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/sv" },
       { label: "KONJA POWER Huvudsida", href: "https://www.konjapower.com" }
@@ -87,6 +97,7 @@ window.KONJA_SHARED_LINKS = {
   cs: {
     title: "Související stránky",
     items: [
+      { label: "KONJA BESS Home", href: "https://konjabess.com" },
       { label: "Bateriová skříň 125kW / 261kWh", href: "https://konjabess.com/125Kw-261kWh-cabinet/cs" },
       { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/cs" },
       { label: "Oficiální web KONJA POWER", href: "https://www.konjapower.com" }
@@ -95,6 +106,7 @@ window.KONJA_SHARED_LINKS = {
   pt: {
     title: "Páginas relacionadas",
     items: [
+      { label: "KONJA BESS Home", href: "https://konjabess.com" },
       { label: "Armário 125kW / 261kWh", href: "https://konjabess.com/125Kw-261kWh-cabinet/pt" },
       { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/pt" },
       { label: "Site oficial KONJA POWER", href: "https://www.konjapower.com" }
@@ -103,6 +115,7 @@ window.KONJA_SHARED_LINKS = {
   el: {
     title: "Σχετικές σελίδες",
     items: [
+      { label: "KONJA BESS Home", href: "https://konjabess.com" },
       { label: "Καμπίνα 125kW / 261kWh", href: "https://konjabess.com/125Kw-261kWh-cabinet/el" },
       { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/el" },
       { label: "Κύρια ιστοσελίδα KONJA POWER", href: "https://www.konjapower.com" }
@@ -111,6 +124,7 @@ window.KONJA_SHARED_LINKS = {
   hu: {
     title: "Kapcsolódó oldalak",
     items: [
+      { label: "KONJA BESS Home", href: "https://konjabess.com" },
       { label: "125kW / 261kWh Szekrény", href: "https://konjabess.com/125Kw-261kWh-cabinet/hu" },
       { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/hu" },
       { label: "KONJA POWER Főoldal", href: "https://www.konjapower.com" }
@@ -119,6 +133,7 @@ window.KONJA_SHARED_LINKS = {
   bg: {
     title: "Свързани страници",
     items: [
+      { label: "KONJA BESS Home", href: "https://konjabess.com" },
       { label: "Шкаф 125kW / 261kWh", href: "https://konjabess.com/125Kw-261kWh-cabinet/bg" },
       { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/bg" },
       { label: "Официален сайт KONJA POWER", href: "https://www.konjapower.com" }
@@ -127,6 +142,7 @@ window.KONJA_SHARED_LINKS = {
   sr: {
     title: "Povezane stranice",
     items: [
+      { label: "KONJA BESS Home", href: "https://konjabess.com" },
       { label: "Orman 125kW / 261kWh", href: "https://konjabess.com/125Kw-261kWh-cabinet/sr" },
       { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/sr" },
       { label: "Zvanični sajt KONJA POWER", href: "https://www.konjapower.com" }
@@ -135,6 +151,7 @@ window.KONJA_SHARED_LINKS = {
   da: {
     title: "Relaterede sider",
     items: [
+      { label: "KONJA BESS Home", href: "https://konjabess.com" },
       { label: "125kW / 261kWh Batteriskab", href: "https://konjabess.com/125Kw-261kWh-cabinet/da" },
       { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/da" },
       { label: "KONJA POWER Hjemmeside", href: "https://www.konjapower.com" }
@@ -143,6 +160,7 @@ window.KONJA_SHARED_LINKS = {
   no: {
     title: "Relaterte sider",
     items: [
+      { label: "KONJA BESS Home", href: "https://konjabess.com" },
       { label: "125kW / 261kWh Batteriskap", href: "https://konjabess.com/125Kw-261kWh-cabinet/no" },
       { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/no" },
       { label: "KONJA POWER Hovedside", href: "https://www.konjapower.com" }
@@ -151,6 +169,7 @@ window.KONJA_SHARED_LINKS = {
   sk: {
     title: "Súvisiace stránky",
     items: [
+      { label: "KONJA BESS Home", href: "https://konjabess.com" },
       { label: "Skriňa 125kW / 261kWh", href: "https://konjabess.com/125Kw-261kWh-cabinet/sk" },
       { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/sk" },
       { label: "Oficiálny web KONJA POWER", href: "https://www.konjapower.com" }
@@ -159,6 +178,7 @@ window.KONJA_SHARED_LINKS = {
   hr: {
     title: "Povezane stranice",
     items: [
+      { label: "KONJA BESS Home", href: "https://konjabess.com" },
       { label: "Ormarić 125kW / 261kWh", href: "https://konjabess.com/125Kw-261kWh-cabinet/hr" },
       { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/hr" },
       { label: "KONJA POWER Službena stranica", href: "https://www.konjapower.com" }
@@ -167,6 +187,7 @@ window.KONJA_SHARED_LINKS = {
   bs: {
     title: "Povezane stranice",
     items: [
+      { label: "KONJA BESS Home", href: "https://konjabess.com" },
       { label: "Ormar 125kW / 261kWh", href: "https://konjabess.com/125Kw-261kWh-cabinet/bs" },
       { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/bs" },
       { label: "KONJA POWER Glavna stranica", href: "https://www.konjapower.com" }
@@ -175,6 +196,7 @@ window.KONJA_SHARED_LINKS = {
   lt: {
     title: "Susiję puslapiai",
     items: [
+      { label: "KONJA BESS Home", href: "https://konjabess.com" },
       { label: "125kW / 261kWh Spinta", href: "https://konjabess.com/125Kw-261kWh-cabinet/lt" },
       { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/lt" },
       { label: "KONJA POWER Pagrindinis puslapis", href: "https://www.konjapower.com" }
@@ -183,6 +205,7 @@ window.KONJA_SHARED_LINKS = {
   sq: {
     title: "Faqet e lidhura",
     items: [
+      { label: "KONJA BESS Home", href: "https://konjabess.com" },
       { label: "Kabineti 125kW / 261kWh", href: "https://konjabess.com/125Kw-261kWh-cabinet/sq" },
       { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/sq" },
       { label: "Faqja kryesore KONJA POWER", href: "https://www.konjapower.com" }
@@ -191,6 +214,7 @@ window.KONJA_SHARED_LINKS = {
   sl: {
     title: "Povezane strani",
     items: [
+      { label: "KONJA BESS Home", href: "https://konjabess.com" },
       { label: "Omara 125kW / 261kWh", href: "https://konjabess.com/125Kw-261kWh-cabinet/sl" },
       { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/sl" },
       { label: "Uradna stran KONJA POWER", href: "https://www.konjapower.com" }
@@ -199,6 +223,7 @@ window.KONJA_SHARED_LINKS = {
   lv: {
     title: "Saistītās lapas",
     items: [
+      { label: "KONJA BESS Home", href: "https://konjabess.com" },
       { label: "125kW / 261kWh Skapis", href: "https://konjabess.com/125Kw-261kWh-cabinet/lv" },
       { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/lv" },
       { label: "KONJA POWER Galvenā lapa", href: "https://www.konjapower.com" }
@@ -207,6 +232,7 @@ window.KONJA_SHARED_LINKS = {
   mk: {
     title: "Поврзани страници",
     items: [
+      { label: "KONJA BESS Home", href: "https://konjabess.com" },
       { label: "Кабинет 125kW / 261kWh", href: "https://konjabess.com/125Kw-261kWh-cabinet/mk" },
       { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/mk" },
       { label: "Официјална страница KONJA POWER", href: "https://www.konjapower.com" }
@@ -215,6 +241,7 @@ window.KONJA_SHARED_LINKS = {
   et: {
     title: "Seotud lehed",
     items: [
+      { label: "KONJA BESS Home", href: "https://konjabess.com" },
       { label: "125kW / 261kWh Akukapp", href: "https://konjabess.com/125Kw-261kWh-cabinet/et" },
       { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/et" },
       { label: "KONJA POWER Pealeht", href: "https://www.konjapower.com" }
@@ -223,6 +250,7 @@ window.KONJA_SHARED_LINKS = {
   tr: {
     title: "İlgili Sayfalar",
     items: [
+      { label: "KONJA BESS Home", href: "https://konjabess.com" },
       { label: "125kW / 261kWh Kabin", href: "https://konjabess.com/125Kw-261kWh-cabinet/tr" },
       { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/tr" },
       { label: "KONJA POWER Ana Sayfa", href: "https://www.konjapower.com" }
@@ -231,6 +259,7 @@ window.KONJA_SHARED_LINKS = {
   kk: {
     title: "Қатысты беттер",
     items: [
+      { label: "KONJA BESS Home", href: "https://konjabess.com" },
       { label: "125kW / 261kWh Шкаф", href: "https://konjabess.com/125Kw-261kWh-cabinet/kk" },
       { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/kk" },
       { label: "KONJA POWER Ресми сайты", href: "https://www.konjapower.com" }
@@ -239,6 +268,7 @@ window.KONJA_SHARED_LINKS = {
   az: {
     title: "Əlaqəli səhifələr",
     items: [
+      { label: "KONJA BESS Home", href: "https://konjabess.com" },
       { label: "125kW / 261kWh Şkaf", href: "https://konjabess.com/125Kw-261kWh-cabinet/az" },
       { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/az" },
       { label: "KONJA POWER Rəsmi saytı", href: "https://www.konjapower.com" }
@@ -247,6 +277,7 @@ window.KONJA_SHARED_LINKS = {
   ka: {
     title: "დაკავშირებული გვერდები",
     items: [
+      { label: "KONJA BESS Home", href: "https://konjabess.com" },
       { label: "125kW / 261kWh კაბინეტი", href: "https://konjabess.com/125Kw-261kWh-cabinet/ka" },
       { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/ka" },
       { label: "KONJA POWER ოფიციალური საიტი", href: "https://www.konjapower.com" }
@@ -255,6 +286,7 @@ window.KONJA_SHARED_LINKS = {
   hy: {
     title: "Հարակից էջեր",
     items: [
+      { label: "KONJA BESS Home", href: "https://konjabess.com" },
       { label: "125kW / 261kWh Պահարան", href: "https://konjabess.com/125Kw-261kWh-cabinet/hy" },
       { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/hy" },
       { label: "KONJA POWER Պաշտոնական կայք", href: "https://www.konjapower.com" }
@@ -263,6 +295,7 @@ window.KONJA_SHARED_LINKS = {
   ar: {
     title: "صفحات ذات صلة",
     items: [
+      { label: "KONJA BESS Home", href: "https://konjabess.com" },
       { label: "خزانة 125kW / 261kWh", href: "https://konjabess.com/125Kw-261kWh-cabinet/ar" },
       { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/ar" },
       { label: "الموقع الرسمي KONJA POWER", href: "https://www.konjapower.com" }
@@ -271,6 +304,7 @@ window.KONJA_SHARED_LINKS = {
   fa: {
     title: "صفحات مرتبط",
     items: [
+      { label: "KONJA BESS Home", href: "https://konjabess.com" },
       { label: "کابینت 125kW / 261kWh", href: "https://konjabess.com/125Kw-261kWh-cabinet/fa" },
       { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/fa" },
       { label: "وب‌سایت رسمی KONJA POWER", href: "https://www.konjapower.com" }
@@ -279,6 +313,7 @@ window.KONJA_SHARED_LINKS = {
   ru: {
     title: "Связанные страницы",
     items: [
+      { label: "KONJA BESS Home", href: "https://konjabess.com" },
       { label: "Шкаф 125kW / 261kWh", href: "https://konjabess.com/125Kw-261kWh-cabinet/ru" },
       { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/ru" },
       { label: "Официальный сайт KONJA POWER", href: "https://www.konjapower.com" }
@@ -287,6 +322,7 @@ window.KONJA_SHARED_LINKS = {
   ga: {
     title: "Leathanaigh ghaolmhara",
     items: [
+      { label: "KONJA BESS Home", href: "https://konjabess.com" },
       { label: "Comh-aireachta 125kW / 261kWh", href: "https://konjabess.com/125Kw-261kWh-cabinet/ga" },
       { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/ga" },
       { label: "Príomhshuíomh KONJA POWER", href: "https://www.konjapower.com" }
@@ -295,6 +331,7 @@ window.KONJA_SHARED_LINKS = {
   fi: {
     title: "Liittyvät sivut",
     items: [
+      { label: "KONJA BESS Home", href: "https://konjabess.com" },
       { label: "125kW / 261kWh Akkukaappi", href: "https://konjabess.com/125Kw-261kWh-cabinet/fi" },
       { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/fi" },
       { label: "KONJA POWER Pääsivusto", href: "https://www.konjapower.com" }
@@ -303,6 +340,7 @@ window.KONJA_SHARED_LINKS = {
   lb: {
     title: "Verwandte Säiten",
     items: [
+      { label: "KONJA BESS Home", href: "https://konjabess.com" },
       { label: "125kW / 261kWh Batterieschaf", href: "https://konjabess.com/125Kw-261kWh-cabinet/lb" },
       { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/lb" },
       { label: "KONJA POWER Haaptsäit", href: "https://www.konjapower.com" }
@@ -311,6 +349,7 @@ window.KONJA_SHARED_LINKS = {
   mt: {
     title: "Paġni relatati",
     items: [
+      { label: "KONJA BESS Home", href: "https://konjabess.com" },
       { label: "Kabinett 125kW / 261kWh", href: "https://konjabess.com/125Kw-261kWh-cabinet/mt" },
       { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/mt" },
       { label: "Sit Uffiċjali KONJA POWER", href: "https://www.konjapower.com" }
@@ -319,6 +358,7 @@ window.KONJA_SHARED_LINKS = {
   is: {
     title: "Tengdar síður",
     items: [
+      { label: "KONJA BESS Home", href: "https://konjabess.com" },
       { label: "125kW / 261kWh Rafhlöðuskápur", href: "https://konjabess.com/125Kw-261kWh-cabinet/is" },
       { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/is" },
       { label: "KONJA POWER Aðalsíða", href: "https://www.konjapower.com" }
@@ -327,6 +367,7 @@ window.KONJA_SHARED_LINKS = {
   vi: {
     title: "Trang liên quan",
     items: [
+      { label: "KONJA BESS Home", href: "https://konjabess.com" },
       { label: "Tủ pin 125kW / 261kWh", href: "https://konjabess.com/125Kw-261kWh-cabinet/vi" },
       { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/vi" },
       { label: "Trang chủ KONJA POWER", href: "https://www.konjapower.com" }
@@ -335,6 +376,7 @@ window.KONJA_SHARED_LINKS = {
   id: {
     title: "Halaman terkait",
     items: [
+      { label: "KONJA BESS Home", href: "https://konjabess.com" },
       { label: "Kabinet 125kW / 261kWh", href: "https://konjabess.com/125Kw-261kWh-cabinet/id" },
       { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/id" },
       { label: "Situs Utama KONJA POWER", href: "https://www.konjapower.com" }
@@ -343,6 +385,7 @@ window.KONJA_SHARED_LINKS = {
   th: {
     title: "หน้าที่เกี่ยวข้อง",
     items: [
+      { label: "KONJA BESS Home", href: "https://konjabess.com" },
       { label: "ตู้แบตเตอรี่ 125kW / 261kWh", href: "https://konjabess.com/125Kw-261kWh-cabinet/th" },
       { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/th" },
       { label: "เว็บไซต์หลัก KONJA POWER", href: "https://www.konjapower.com" }
@@ -351,6 +394,7 @@ window.KONJA_SHARED_LINKS = {
   ms: {
     title: "Halaman berkaitan",
     items: [
+      { label: "KONJA BESS Home", href: "https://konjabess.com" },
       { label: "Kabinet 125kW / 261kWh", href: "https://konjabess.com/125Kw-261kWh-cabinet/ms" },
       { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/ms" },
       { label: "Laman Utama KONJA POWER", href: "https://www.konjapower.com" }
@@ -359,6 +403,7 @@ window.KONJA_SHARED_LINKS = {
   hi: {
     title: "संबंधित पृष्ठ",
     items: [
+      { label: "KONJA BESS Home", href: "https://konjabess.com" },
       { label: "125kW / 261kWh कैबिनेट", href: "https://konjabess.com/125Kw-261kWh-cabinet/hi" },
       { label: "125kW / 261kWh Structure & Layout", href: "https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/hi" },
       { label: "KONJA POWER मुख्य वेबसाइट", href: "https://www.konjapower.com" }
@@ -427,7 +472,7 @@ function detectKonjaLang() {
 }
 
 /**
- * Inject compact CSS for both Related Landing Pages and Social Media Icons.
+ * Inject compact CSS for the unified footer block (Related Landing Pages + Social Media Icons).
  */
 function injectKonjaFooterStyles() {
   if (document.getElementById("konja-shared-footer-styles")) {
@@ -436,7 +481,8 @@ function injectKonjaFooterStyles() {
   var style = document.createElement("style");
   style.id = "konja-shared-footer-styles";
   style.textContent = [
-    ".konja-related-wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px;margin:0;padding:8px 0 4px;}",
+    ".konja-footer-unified{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;width:100%;margin:0 auto;padding:10px 0 4px;}",
+    ".konja-related-wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px;margin:0;padding:0;}",
     ".konja-related-title{font-size:12px;color:#94a3b8;margin-right:4px;}",
     ".konja-related-link{display:inline-flex;align-items:center;padding:4px 10px;border-radius:6px;font-size:12px;color:#e2e8f0 !important;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.14);text-decoration:none;transition:background-color .2s ease,border-color .2s ease,color .2s ease;}",
     ".konja-related-link:hover{color:#ffffff !important;background:rgba(44,216,213,0.16);border-color:rgba(44,216,213,0.45);}",
@@ -515,11 +561,13 @@ window.renderKonjaSocialLinks = function (container) {
   container.setAttribute("data-konja-social-rendered", "true");
 };
 
-// Automatically inject ONCE: 1) Related Landing Pages ON TOP, 2) Social Media Icons AT THE VERY BOTTOM
-// Also removes any duplicate related-links blocks rendered by external/legacy footer scripts.
+// Automatically unify into a SINGLE block across ALL pages:
+//   1) Related Landing Pages ON TOP
+//   2) Compact Social Media Icons AT THE VERY BOTTOM
+// Includes global deduplication of legacy/external blocks (#konja-shared-links-section, etc.).
 (function () {
-  function isSameRelatedBlock(el, canonicalWrap) {
-    if (!el || el === canonicalWrap) return false;
+  function isSameRelatedBlock(el, unified) {
+    if (!el || el === unified) return false;
     var text = (el.textContent || "").replace(/\s+/g, " ").trim();
     if (!text) return false;
     var hasKnownLabels =
@@ -531,21 +579,52 @@ window.renderKonjaSocialLinks = function (container) {
     return hasKnownLabels && linkCount >= 2;
   }
 
-  function dedupeRelatedBlocks(canonicalWrap) {
-    // 1. Remove external legacy <section id="konja-shared-links-section"> placed outside <footer>
+  function getOrCreateUnifiedContainer() {
+    var existing = document.getElementById("konja-footer-unified-block");
+    if (existing) return existing;
+
+    var footer = document.querySelector("footer");
+    var anchor =
+      document.querySelector("#shared-links-container, #konja-related-links") ||
+      footer ||
+      document.body;
+    if (!anchor) return null;
+
+    var unified = document.createElement("div");
+    unified.id = "konja-footer-unified-block";
+    unified.className = "konja-footer-unified";
+
+    if (anchor === footer || anchor === document.body) {
+      anchor.appendChild(unified);
+    } else {
+      anchor.innerHTML = "";
+      anchor.appendChild(unified);
+    }
+    return unified;
+  }
+
+  function dedupeBlocks(unified) {
+    // 1. Remove external legacy <section id="konja-shared-links-section">
     var legacySections = Array.prototype.slice.call(
       document.querySelectorAll("#konja-shared-links-section")
     );
     legacySections.forEach(function (sec) {
-      if (canonicalWrap && (sec === canonicalWrap || sec.contains(canonicalWrap))) return;
+      if (unified && (sec === unified || sec.contains(unified))) return;
       sec.remove();
     });
 
-    // 2. Remove duplicate .konja-related-wrap anywhere in document
-    var wraps = Array.prototype.slice.call(document.querySelectorAll(".konja-related-wrap"));
-    wraps.forEach(function (w) {
-      if (w !== canonicalWrap) {
+    // 2. Remove any .konja-related-wrap or .konja-social-bar outside the unified block
+    var allWraps = Array.prototype.slice.call(document.querySelectorAll(".konja-related-wrap"));
+    allWraps.forEach(function (w) {
+      if (!unified || !unified.contains(w)) {
         w.remove();
+      }
+    });
+
+    var allBars = Array.prototype.slice.call(document.querySelectorAll(".konja-social-bar"));
+    allBars.forEach(function (b) {
+      if (!unified || !unified.contains(b)) {
+        b.remove();
       }
     });
 
@@ -556,10 +635,8 @@ window.renderKonjaSocialLinks = function (container) {
     );
     candidates.forEach(function (el) {
       if (!el || !el.parentNode) return;
-      if (canonicalWrap && (canonicalWrap.contains(el) || el.contains(canonicalWrap))) return;
-      if (el.classList && el.classList.contains("konja-social-bar")) return;
-      if (el.closest && el.closest(".konja-social-bar")) return;
-      if (isSameRelatedBlock(el, canonicalWrap)) {
+      if (unified && (unified === el || unified.contains(el) || el.contains(unified))) return;
+      if (isSameRelatedBlock(el, unified)) {
         if (el.tagName !== "FOOTER" && !el.querySelector("footer")) {
           el.remove();
         }
@@ -568,42 +645,33 @@ window.renderKonjaSocialLinks = function (container) {
   }
 
   function initKonjaFooter() {
-    var relatedEl = document.querySelector("#shared-links-container, #konja-related-links");
-    var socialEl = document.querySelector("#konja-social-links, .konja-social-links, #shared-social-container");
-    var footer = document.querySelector("footer");
+    injectKonjaFooterStyles();
+    var unified = getOrCreateUnifiedContainer();
+    if (!unified) return;
 
-    // 1. Render Related Landing Pages ON TOP (only once)
-    var canonicalWrap = document.querySelector(".konja-related-wrap");
-    if (!canonicalWrap) {
-      if (relatedEl) {
-        window.renderKonjaRelatedLinks(relatedEl);
-      } else if (footer) {
-        window.renderKonjaRelatedLinks(footer);
-      }
-      canonicalWrap = document.querySelector(".konja-related-wrap");
+    // Clear duplicate legacy blocks first
+    dedupeBlocks(unified);
+
+    // 1. Always ensure Related Landing Pages are rendered FIRST (on top) inside unified block
+    if (!unified.querySelector(".konja-related-wrap")) {
+      window.renderKonjaRelatedLinks(unified);
     }
 
-    // 2. Deduplicate any duplicate Related Landing Pages blocks
-    dedupeRelatedBlocks(canonicalWrap);
-
-    // 3. Render compact Social Media Icons AT THE VERY BOTTOM (only once)
-    if (!document.querySelector(".konja-social-bar")) {
-      if (socialEl) {
-        window.renderKonjaSocialLinks(socialEl);
-      } else if (footer) {
-        window.renderKonjaSocialLinks(footer);
-      }
+    // 2. Always ensure compact Social Media Icons are rendered LAST (at bottom) inside unified block
+    if (!unified.querySelector(".konja-social-bar")) {
+      window.renderKonjaSocialLinks(unified);
     }
 
-    var bars = Array.prototype.slice.call(document.querySelectorAll(".konja-social-bar"));
-    for (var j = 1; j < bars.length; j++) {
-      bars[j].remove();
+    // 3. Guarantee strict visual order inside the single unified block
+    var wrap = unified.querySelector(".konja-related-wrap");
+    var bar = unified.querySelector(".konja-social-bar");
+    if (wrap && bar && wrap.compareDocumentPosition(bar) & Node.DOCUMENT_POSITION_PRECEDING) {
+      unified.appendChild(bar);
     }
   }
 
   function scheduleDedupe() {
     initKonjaFooter();
-    // Run a couple of short follow-up passes in case another script injects late
     setTimeout(initKonjaFooter, 150);
     setTimeout(initKonjaFooter, 600);
   }
