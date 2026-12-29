@@ -561,29 +561,71 @@ window.renderKonjaSocialLinks = function (container) {
 };
 
 // Automatically inject ONCE: 1) Related Landing Pages ON TOP, 2) Social Media Icons AT THE VERY BOTTOM
-// Includes global deduplication so duplicate links/social bars are never rendered even if the script is loaded twice.
+// Also removes any duplicate related-links blocks rendered by external/legacy footer scripts.
 (function () {
+  function isSameRelatedBlock(el, canonicalWrap) {
+    if (!el || el === canonicalWrap) return false;
+    var text = (el.textContent || "").replace(/\s+/g, " ").trim();
+    if (!text) return false;
+    var hasKnownLabels =
+      text.indexOf("125kW / 261kWh") !== -1 ||
+      text.indexOf("5.015MWh") !== -1 ||
+      text.indexOf("PV + Storage") !== -1 ||
+      text.indexOf("KONJA POWER Main Site") !== -1;
+    var linkCount = el.querySelectorAll("a").length;
+    return hasKnownLabels && linkCount >= 2;
+  }
+
+  function dedupeRelatedBlocks(canonicalWrap) {
+    var footer = document.querySelector("footer");
+    if (!footer) return;
+
+    // 1. Remove duplicate .konja-related-wrap first
+    var wraps = Array.prototype.slice.call(footer.querySelectorAll(".konja-related-wrap"));
+    wraps.forEach(function (w) {
+      if (w !== canonicalWrap) {
+        w.remove();
+      }
+    });
+
+    // 2. Remove any other legacy/duplicate Related Landing Pages containers inside footer
+    var candidates = Array.prototype.slice.call(
+      footer.querySelectorAll("div, section, nav, ul")
+    );
+    candidates.forEach(function (el) {
+      if (!el || !el.parentNode) return;
+      if (canonicalWrap && (canonicalWrap.contains(el) || el.contains(canonicalWrap))) return;
+      if (el.classList && el.classList.contains("konja-social-bar")) return;
+      if (el.closest && el.closest(".konja-social-bar")) return;
+      if (isSameRelatedBlock(el, canonicalWrap)) {
+        // Avoid removing the outer footer wrapper itself
+        if (el.tagName !== "FOOTER" && !el.querySelector("footer")) {
+          el.remove();
+        }
+      }
+    });
+  }
+
   function initKonjaFooter() {
     var relatedEl = document.querySelector("#shared-links-container, #konja-related-links");
     var socialEl = document.querySelector("#konja-social-links, .konja-social-links, #shared-social-container");
     var footer = document.querySelector("footer");
 
-    // 1. Render Related Landing Pages ONLY ONCE
-    if (!document.querySelector(".konja-related-wrap")) {
+    // 1. Render Related Landing Pages ON TOP (only once)
+    var canonicalWrap = document.querySelector(".konja-related-wrap");
+    if (!canonicalWrap) {
       if (relatedEl) {
         window.renderKonjaRelatedLinks(relatedEl);
       } else if (footer) {
         window.renderKonjaRelatedLinks(footer);
       }
+      canonicalWrap = document.querySelector(".konja-related-wrap");
     }
 
-    // 2. Clean up any duplicate .konja-related-wrap nodes if present
-    var wraps = document.querySelectorAll(".konja-related-wrap");
-    for (var i = 1; i < wraps.length; i++) {
-      wraps[i].remove();
-    }
+    // 2. Deduplicate any duplicate Related Landing Pages blocks
+    dedupeRelatedBlocks(canonicalWrap);
 
-    // 3. Render compact Social Media Icons AT THE VERY BOTTOM ONLY ONCE
+    // 3. Render compact Social Media Icons AT THE VERY BOTTOM (only once)
     if (!document.querySelector(".konja-social-bar")) {
       if (socialEl) {
         window.renderKonjaSocialLinks(socialEl);
@@ -592,16 +634,24 @@ window.renderKonjaSocialLinks = function (container) {
       }
     }
 
-    // 4. Clean up any duplicate .konja-social-bar nodes if present
-    var bars = document.querySelectorAll(".konja-social-bar");
+    var bars = Array.prototype.slice.call(document.querySelectorAll(".konja-social-bar"));
     for (var j = 1; j < bars.length; j++) {
       bars[j].remove();
     }
   }
 
-  if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", initKonjaFooter);
-  } else {
+  function scheduleDedupe() {
     initKonjaFooter();
+    // Run a couple of short follow-up passes in case another script injects late
+    setTimeout(initKonjaFooter, 150);
+    setTimeout(initKonjaFooter, 600);
   }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", scheduleDedupe);
+  } else {
+    scheduleDedupe();
+  }
+
+  window.addEventListener("load", scheduleDedupe);
 })();
